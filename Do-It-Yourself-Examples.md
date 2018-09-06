@@ -1,6 +1,6 @@
 Here will be given some examples that are asked of the user to actually implement them, solutions provided at the bottom for all - asking for more users to provide more assignments and offer interesting solutions to them.
 
-# How to add examples?
+# How to add and test your own examples?
 
 The easiest way to add your own example at this point would be to use the existing project infrastructure of the tutorials within Learning Journey.
 
