@@ -1,4 +1,4 @@
-  [<<< Previous Page](https://github.com/librecores/riscv-sodor/wiki/Learning-journey) (Start Learning Journey)    [Next page >>>](https://github.com/librecores/riscv-sodor/wiki/Setting-up-Chisel) (Setting up Chisel)
+  [<<< Previous Page](../Learning-journey) (Start Learning Journey)    [Next page >>>](../Setting-up-Chisel) (Setting up Chisel)
 
 ### Why Chisel?
 
@@ -34,4 +34,4 @@ At first, it won't be clear from the examples how Chisel is any different from V
 
 For example, in Diplomacy, which is used in Rocket Chip, it uses a split scheme, where modules are declared, but not connected to each other.  Instead, calculations are done, which negotiate things like bus widths, optional features, number of connections, and so forth.  All of the declared modules agree on these, and then in a second phase the actual circuits are instantiated, based on the negotiated parameter values.  This is done by using Lazy Module feature, Mixins (a form of multiple inheritance) and so forth.  These are all covered in the advanced examples, after the basic Chisel learning is complete.   
 
-[<<< Previous Page](https://github.com/librecores/riscv-sodor/wiki/Learning-journey) (Start Learning Journey)    [Next page >>>](https://github.com/librecores/riscv-sodor/wiki/Setting-up-Chisel) (Setting up Chisel)
+  [<<< Previous Page](../Learning-journey) (Start Learning Journey)    [Next page >>>](../Setting-up-Chisel) (Setting up Chisel)
