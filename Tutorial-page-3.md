@@ -1,4 +1,4 @@
-[<<< Previous Page](https://github.com/librecores/riscv-sodor/wiki/Tutorial-page-2) (Tutorial page 2)  [Next Page >> ](https://github.com/librecores/riscv-sodor/wiki/Tutorial-temp-end) (Tutorial temp end)
+[<<< Previous Page](Tutorial-page-2) (Tutorial page 2)  [Next Page >> ](Tutorial-temp-end) (Tutorial temp end)
 
 ## 3. Basic Types and Operations
 
@@ -623,7 +623,7 @@ test:run-main problems.Launcher Adder
 
 until your circuit passes the tests.
 
-[<<< Previous Page](https://github.com/librecores/riscv-sodor/wiki/Tutorial-page-2) (Tutorial page 2)  [Next Page >> ](https://github.com/librecores/riscv-sodor/wiki/Tutorial-temp-end) (Tutorial temp end)
+[<<< Previous Page](Tutorial-page-2) (Tutorial page 2)  [Next Page >> ](Tutorial-temp-end) (Tutorial temp end)
 
 ***
 [[Tutorial Home]]
