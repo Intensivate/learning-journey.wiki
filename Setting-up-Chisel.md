@@ -1,4 +1,4 @@
-[<<< Previous Page](https://github.com/librecores/riscv-sodor/wiki/Big-Picture) (The Chisel Big Picture)  [Next Page >> ](https://github.com/librecores/riscv-sodor/wiki/Chisel-Introductory-Examples) (Chisel Introductory Examples)
+[<<< Previous Page](Big-Picture) (The Chisel Big Picture)  [Next Page >> ](Chisel-Introductory-Examples) (Chisel Introductory Examples)
 
 
 **CHISEL2 NOTE**: This and all other parts of the Learning Journey are concerned with Chisel 3 - the current version of the language. However, if you are for some reason **interested in the deprecated Chisel 2 version**, we've set up a page collecting the appropriate documentation [here](Chisel2).
@@ -75,7 +75,7 @@ What this did was first run the Chisel program "Hello", which generated a circui
 
 Congratulations, you've successfully run your first Chisel program, which generated Verilog code and simulated it with Verilator.
 
-[<<< Previous Page](https://github.com/librecores/riscv-sodor/wiki/Big-Picture) (The Chisel Big Picture)  [Next Page >> ](https://github.com/librecores/riscv-sodor/wiki/Chisel-Introductory-Examples) (Chisel Introductory Examples)
+[<<< Previous Page](Big-Picture) (The Chisel Big Picture)  [Next Page >> ](Chisel-Introductory-Examples) (Chisel Introductory Examples)
 
 ***
 
