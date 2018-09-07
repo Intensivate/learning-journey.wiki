@@ -1,4 +1,4 @@
-[<<< Previous Page](https://github.com/librecores/riscv-sodor/wiki/Setting-up-Chisel) (Setting up Chisel)  [Next Page >> ](https://github.com/librecores/riscv-sodor/wiki/Tutorial-Page-1) (Tutorial page 1)
+[<<< Previous Page](Setting-up-Chisel) (Setting up Chisel)  [Next Page >> ](Tutorial-Page-1) (Tutorial page 1)
 
 In this section first an important practice of maintaining the directory structure is described and, then, the introductory examples of digital circuits implementation using Chisel are presented.
 
@@ -98,6 +98,6 @@ expect(...) # read the circuit output and compare to the correct result
 ```
 Please note how the ports of the multiplexer are referenced from within the harness.
 
-[<<< Previous Page](https://github.com/librecores/riscv-sodor/wiki/Setting-up-Chisel) (Setting up Chisel)  [Next Page >> ](https://github.com/librecores/riscv-sodor/wiki/Tutorial-Page-1) (Tutorial page 1)
+[<<< Previous Page](Setting-up-Chisel) (Setting up Chisel)  [Next Page >> ](Tutorial-Page-1) (Tutorial page 1)
 
 If you come with a strong Verilog background, check out the [[Comparison to Verilog]] table.
