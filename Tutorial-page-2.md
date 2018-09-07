@@ -1,4 +1,4 @@
-[<<< Previous Page](https://github.com/librecores/riscv-sodor/wiki/Tutorial-page-1) (Tutorial page 1)  [Next Page >> ](https://github.com/librecores/riscv-sodor/wiki/Tutorial-page-3) (Tutorial page 3)
+[<<< Previous Page](Tutorial-page-1) (Tutorial page 1)  [Next Page >> ](Tutorial-page-3) (Tutorial page 3)
 
 ## 2.2 Combinational Logic
 
@@ -354,7 +354,7 @@ test:run-main problems.Launcher Accumulator
  
 until your circuit passes the tests.
 
-[<<< Previous Page](https://github.com/librecores/riscv-sodor/wiki/Tutorial-page-1) (Tutorial page 1)  [Next Page >> ](https://github.com/librecores/riscv-sodor/wiki/Tutorial-page-3) (Tutorial page 3)
+[<<< Previous Page](Tutorial-page-1) (Tutorial page 1)  [Next Page >> ](Tutorial-page-3) (Tutorial page 3)
 
 ***
 [[Tutorial Home]]
