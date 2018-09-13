@@ -27,3 +27,5 @@ Community page.  Please add your own experiences here.  Feel free to create a li
 [[Muhammad Ali Akhtar]]
 
 [[Nikolay Poperechnyi]]
+
+[Alaa Salman](https://github.com/Intensivate/learning-journey/wiki/Alaa-Salman)
