@@ -54,7 +54,7 @@ class BasicALU extends Module {
   io.output := 0.U
   when (io.opcode === 0.U) { 
     io.output := io.a                   // pass A 
-  } .elsewhen (io.opcode === 1.U)) { 
+  } .elsewhen (io.opcode === 1.U) { 
     io.output := io.b                   // pass B 
   } .elsewhen (io.opcode === 2.U) { 
     io.output := io.a + 1.U         // inc A by 1 
