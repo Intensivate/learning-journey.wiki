@@ -9,7 +9,5 @@ I think that seq.fill(32) defines that it will be 32 registers but I can't know 
 
 
 2- Every time I try to maka a new .scala file like MyMux.scala in learning journey problems file and MyMuxTests.scala in learning journey tests file and then try to run it using
-`test:run-main problems.Launcher MyMux`
-
-I got an error says `Bad tutorial name: MyMux
+`test:run-main problems.Launcher MyMux` I got an error says `Bad tutorial name: MyMux
 `
