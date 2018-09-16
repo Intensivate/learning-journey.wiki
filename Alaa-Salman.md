@@ -8,8 +8,8 @@ Confusing parts:
 I think that seq.fill(32) defines that it will be 32 registers but I can't know what the width of the register. should we add UInt(32.W) to define a width of 32bit?, If we don't it will be 1bit register, is that right?
 
 
-2- Every time I try to maka a new .scala file like MyMux.scala in learning journey problems file aand MyMuxTests.scala in learning hourney tests file and then try to run it using
-`test:run-main problems.Launcher Mux`
+2- Every time I try to maka a new .scala file like MyMux.scala in learning journey problems file and MyMuxTests.scala in learning journey tests file and then try to run it using
+`test:run-main problems.Launcher MyMux`
 
 I got an error says `Bad tutorial name: MyMux
 `
