@@ -11,3 +11,4 @@ Confusing parts:
 Hello @Alaa Salman,
 you need to perform the project setup as explained here: https://github.com/Intensivate/learning-journey/wiki/Do-It-Yourself-Examples
 
+2- In the Cake Pattern there is no explanation for the difference between Outer and Inner twin.
