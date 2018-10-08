@@ -60,3 +60,57 @@ After the functionality tests come out clean, you can proceed to generate Verilo
 $ sbt
 > test:runMain examples.Launcher exampl1 --backend-name=verilator
 ```
+# One way to monitor runtime execution
+
+...is to use the provided `printf` function in one of the following ways:
+
+## 1. Scala-style: 
+
+There is a custom string interpolator `p`, example usage being:
+
+```scala
+val myUInt = 33.U
+printf(p"myUInt = $myUInt") // myUInt = 33
+```
+
+For now, these formats are available:
+
+```scala
+// Hexadecimal
+printf(p"myUInt = 0x${Hexadecimal(myUInt)}") // myUInt = 0x21
+// Binary
+printf(p"myUInt = ${Binary(myUInt)}") // myUInt = 100001
+// Character
+printf(p"myUInt = ${Character(myUInt)}") // myUInt = !
+```
+
+There are more options, but we will provide them in the page [[Advanced-Printing]] (yet to be made).
+
+## 2. C-style:
+
+In this case, Chisel allows the following format specifiers:
+
+|Specifier|Meaning|
+|---|---|
+|%d|decimal number|
+|%x|hexadecimal number
+|%b|binary number|
+|%c|8-bit ASCII character|
+|%%|literal percent|
+
+whereas the escape characters are given as:
+
+|Character|Meaning|
+|---|---|
+|\n|newline|
+|\t|tab|
+|\"|literal double quote|
+|\'|literal single quote|
+|\\|literal backslash|
+
+Finally, example usage:
+
+```scala
+val myUInt = 32.U
+printf("myUInt = %d", myUInt) // myUInt = 32
+```
