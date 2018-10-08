@@ -92,21 +92,21 @@ In this case, Chisel allows the following format specifiers:
 
 |Specifier|Meaning|
 |---|---|
-|%d|decimal number|
-|%x|hexadecimal number
-|%b|binary number|
-|%c|8-bit ASCII character|
-|%%|literal percent|
+|`%d`|decimal number|
+|`%x`|hexadecimal number
+|`%b`|binary number|
+|`%c`|8-bit ASCII character|
+|`%%`|literal percent|
 
 whereas the escape characters are given as:
 
 |Character|Meaning|
 |---|---|
-|\\n|newline|
-|\\t|tab|
-|\\"|literal double quote|
-|\\'|literal single quote|
-|\\\\|literal backslash|
+|`\\n`|newline|
+|`\\t`|tab|
+|`\\"`|literal double quote|
+|`\\'`|literal single quote|
+|`\\\`|literal backslash|
 
 Finally, example usage:
 
