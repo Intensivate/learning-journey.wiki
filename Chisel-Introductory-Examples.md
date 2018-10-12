@@ -92,9 +92,9 @@ class Mux2Tests(c: Mux2) extends PeekPokeTester(c) {
 extends the base class used for creating tests of Chisel circuits. Then, wrapped in three `for` loops (omitted from explanations here), three functions are used to test the behavior of DUT:
 
 ```scala
-poke(...) # bring 0 or 1 to each of the circuit inputs: sel, in0 and in1
-step(...) # advance one tick of the main clock
-expect(...) # read the circuit output and compare to the correct result
+poke(...) // bring 0 or 1 to each of the circuit inputs: sel, in0 and in1
+step(...) // advance one tick of the main clock
+expect(...) // read the circuit output and compare to the correct result
 ```
 Please note how the ports of the multiplexer are referenced from within the harness.
 
