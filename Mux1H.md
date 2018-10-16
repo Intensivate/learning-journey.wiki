@@ -18,3 +18,5 @@ Mux1H(sel:Bits/Iterable[Bool], in:Iterable[Data]): Data
 meaning that the value stored in the outer `Reg` represents the select input of the Mux, whereas the `s2` represents the information input.
 
 Finally, based on the value of the select input, the `s3` takes the appropriate value from `s2`.
+
+Further information: https://github.com/freechipsproject/chisel3/wiki/Muxes-and-Input-Selection#mux1h
