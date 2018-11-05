@@ -1,4 +1,10 @@
-(all Scala sources are referenced relatively to `src/main/scala`)
+Assumptions and conventions
+---------------------------
+- Data here reflects rocket chip as of [5d7a0e](https://github.com/freechipsproject/rocket-chip/tree/5d7a0e7c42278e523d68f980bf6d1c9674f6bdab) (dated 2018-04-23)
+- All Scala sources are referenced relatively to `src/main/scala`
+
+Information
+-----------
 * Default configs are located in `system/Configs.scala` (package `freechips.rocketchip.system`)
 * Configs in `system/Configs.scala` are defined as **chained config** - concatenation of partial configs which are defined in `subsystem/Configs.scala`
 * Usual approach is to define a partial config(s) and chain them together like this:
