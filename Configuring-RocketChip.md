@@ -1,10 +1,23 @@
 (all Scala sources are referenced relatively to `src/main/scala`)
 * Default configs are located in `system/Configs.scala` (package `freechips.rocketchip.system`)
 * Configs in `system/Configs.scala` are defined as **chained config** - concatenation of partial configs which are defined in `subsystem/Configs.scala`
-* `make CONFIG=SomeConfig` within emulator folder will do a lookup for the `freechips.rocketchip.system.SomeConfig` (lookup is done by SBT). That config is NOT required to reside specifically in `system/Configs.scala` file.
+* Usual approach is to define a partial config(s) and chain them together like this:
+```scala
+class MyCustomPartialConfig extends Config((site, here, up) => {
+  case SomePredefinedConfigKey => ???
+}
+
+class MyCustomConfig extends Config(new MyCustomPartialConfig ++ new BaseConfig)
+```
+* `make CONFIG=MyCustomConfig` within emulator folder will do a lookup for the `freechips.rocketchip.system.MyCustomConfig` (lookup is done by SBT). That config is NOT required to reside specifically in `system/Configs.scala` file.
 * These partial configs are defined as `(View, View, View) => PartialFunction[Any, Any]`
   * Left-hand side arguments are named as `site, here, up` and their meaning are as follows:
-    * `site` - **???** _(reference to the whole config chain?)_
-    * `here` - current partial config within configuration chain
-    * `up` - partial configs following current (and thus having lower priority) in configuration chain
+
+|Default name|Description|In-depth runtime details|
+|-|-|-|
+|site|entire config chain being used|For the example above that would be `MyCustomConfig` wrapped within `Config(ChainParameters(new MyCustomConfig, new EmptyParameters))`)|
+|here|current partial config within configuration chain|For the example above, the partial function from `MyCustomPartialConfig` will be taken and wrapped within `PartialParameters`. Note that `MyCustomPartialConfig` instance itself **will not be reachable**, only its partial function is being passed here|
+|up|partial configs following current (and thus having lower priority) in configuration chain|`ChainView` of `PartialParameters`, terminated with `TerminalView`|
+
+* 
   * Right-hand side is a partial function from one of the pre-defined keys (which extends `Field[T]`) to a result of type `T`
