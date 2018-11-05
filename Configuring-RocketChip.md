@@ -5,6 +5,6 @@
 * These partial configs are defined as `(View, View, View) => PartialFunction[Any, Any]`
   * Left-hand side arguments are named as `site, here, up` and their meaning are as follows:
     * `site` - **???** _(reference to the whole config chain?)_
-    * `here` - used to reference current partial config within configuration chain
-    * `up` - used to reference partial configs following current (and thus having lower priority) in configuration chain
+    * `here` - current partial config within configuration chain
+    * `up` - partial configs following current (and thus having lower priority) in configuration chain
   * Right-hand side is a partial function from one of the pre-defined keys (which extends `Field[T]`) to a result of type `T`
