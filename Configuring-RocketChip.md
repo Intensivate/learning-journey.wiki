@@ -5,7 +5,7 @@ Assumptions and conventions
 * Useful tools for reverse-engineering configuration process, withing a custom config:
   * `println` statements
   * `new Exception("comment").printStackTrace()`
-  * Overriding `toString`
+  * Overriding `toString` in existing classes
   * `???` statement to cause execution to fail
 
 Information
