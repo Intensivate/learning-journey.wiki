@@ -1,7 +1,12 @@
 Assumptions and conventions
 ---------------------------
-- Data here reflects rocket chip as of [5d7a0e](https://github.com/freechipsproject/rocket-chip/tree/5d7a0e7c42278e523d68f980bf6d1c9674f6bdab) (dated 2018-04-23)
-- All Scala sources are referenced relatively to `src/main/scala`
+* Data here reflects rocket chip as of [5d7a0e](https://github.com/freechipsproject/rocket-chip/tree/5d7a0e7c42278e523d68f980bf6d1c9674f6bdab) (dated 2018-04-23)
+* All Scala sources are referenced relatively to `src/main/scala`
+* Useful tools for reverse-engineering configuration process, withing a custom config:
+  * `println` statements
+  * `new Exception("comment").printStackTrace()`
+  * Overriding `toString`
+  * `???` statement to cause execution to fail
 
 Information
 -----------
