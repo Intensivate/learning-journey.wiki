@@ -67,7 +67,7 @@ import chisel3.experimental._
 import chisel3.util.HasBlackBoxResource
 ```
 
-4. Where is what?
+## 4. Where is what?
 
 The wrapper then continues to provide input/output interfaces and to include the required Verilog:
 
