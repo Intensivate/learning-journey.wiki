@@ -198,4 +198,4 @@ endmodule
 
 ## References
 
-This page was developed based on the discussion in (this)[https://stackoverflow.com/questions/52880180/the-type-mismatch-error-while-using-chisel3-blackbox] StackOverflow thread. Please feel free to post any comments/updates there, but also kindly consider supporting the Learning Journey by contributing to the [[User-Experiences]] page.
+This page was developed based on the discussion in [this](https://stackoverflow.com/questions/52880180/the-type-mismatch-error-while-using-chisel3-blackbox) StackOverflow thread. Please feel free to post any comments/updates there, but also kindly consider supporting the Learning Journey by contributing to the [[User Experiences]] page.
