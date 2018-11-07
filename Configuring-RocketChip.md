@@ -31,4 +31,4 @@ class MyCustomConfig extends Config(new MyCustomPartialConfig ++ new BaseConfig)
 |up|partial configs following current (and thus having lower priority) in configuration chain|Nested `ChainView`s of partial configs terminated with `TerminalView`. For the example above: `ChainView(BaseConfig, ChainView(EmptyParameters, TerminalView))`. It is usually used as `up(param, site)`, i.e. `site` is being passed explicitly|
 
 * 
-  * Right-hand side is a partial function from one of the pre-defined keys (which extends `Field[T]`) to a result of type `T`
+  * Right-hand side is a partial function from one of the pre-defined keys (which extends `Field[T]`) to a result of type `T`. Get a value of the key from config is done via `params(Key)` (where `params` is a configuration instance)
