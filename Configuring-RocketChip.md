@@ -32,4 +32,11 @@ class MyCustomConfig extends Config(new MyCustomPartialConfig ++ new BaseConfig)
 
 * 
   * Right-hand side is a partial function from one of the pre-defined keys (which extends `Field[T]`) to a result of type `T`. Value is then retrieved from config via `params(Key)` (where `params` is a configuration instance)
-* Rocket tiles are configured via `RocketTilesKey` and `RocketCrossingKey`. They both extends `Field[Seq[...]]` because each tile has its own config. Actual layout of rocket tiles is done in `subsystem/RocketSubsystem.scala`, see `trait HasRocketTiles`.
+* Rocket tiles are configured via `RocketTilesKey` and `RocketCrossingKey`. They both extends `Field[Seq[...]]` because each tile has its own config.
+  * Actual layout of rocket tiles is done in `subsystem/RocketSubsystem.scala`, see `trait HasRocketTiles`.
+  * Each of these config params has nested structure, so tweaking some embedded knob in partial config is done like this:
+```scala
+case RocketTilesKey => up(RocketTilesKey, site) map { r =>
+  r.copy(dcache = r.dcache.map(_.copy(nSets = 100500)))
+}
+```
