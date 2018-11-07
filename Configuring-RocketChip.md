@@ -32,3 +32,4 @@ class MyCustomConfig extends Config(new MyCustomPartialConfig ++ new BaseConfig)
 
 * 
   * Right-hand side is a partial function from one of the pre-defined keys (which extends `Field[T]`) to a result of type `T`. Value is then retrieved from config via `params(Key)` (where `params` is a configuration instance)
+* Rocket tiles are configured via `RocketTilesKey` and `RocketCrossingKey`. They both extends `Field[Seq[...]]` because each tile has its own config. Actual layout of rocket tiles is done in `subsystem/RocketSubsystem.scala`, see `trait HasRocketTiles`.
