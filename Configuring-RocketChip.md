@@ -24,7 +24,7 @@ class MyCustomConfig extends Config(new MyCustomPartialConfig ++ new BaseConfig)
 * These partial configs are defined as `(View, View, View) => PartialFunction[Any, Any]`
   * Left-hand side arguments are named as `site, here, up` and their meaning are as follows:
 
-|Default name|Description|In-depth runtime details|
+|Default name|Description|Runtime and usage details|
 |-|-|-|
 |site|entire config chain being used|For the example above that would be `MyCustomConfig` wrapped within `Config(ChainParameters(MyCustomConfig, EmptyParameters))`. It's usually used to fetch values of other keys.|
 |here|current partial config within configuration chain|For the example above, the partial function from `MyCustomPartialConfig` will be taken and wrapped within `PartialParameters`. Note that `MyCustomPartialConfig` instance itself **will not be reachable**, only its partial function is being passed here|
