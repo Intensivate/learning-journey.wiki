@@ -20,7 +20,6 @@ class MyCustomPartialConfig extends Config((site, here, up) => {
 
 class MyCustomConfig extends Config(new MyCustomPartialConfig ++ new BaseConfig)
 ```
-* `make CONFIG=MyCustomConfig` within emulator folder will do a lookup for the `freechips.rocketchip.system.MyCustomConfig` (lookup is done by SBT). That config is NOT required to reside specifically in `system/Configs.scala` file.
 * These partial configs are defined as `(View, View, View) => PartialFunction[Any, Any]`
   * Left-hand side arguments are named as `site, here, up` and their meaning are as follows:
 
@@ -32,6 +31,7 @@ class MyCustomConfig extends Config(new MyCustomPartialConfig ++ new BaseConfig)
 
 * 
   * Right-hand side is a partial function from one of the pre-defined keys (which extends `Field[T]`) to a result of type `T`. Value is then retrieved from config via `params(Key)` (where `params` is a configuration instance)
+* `make CONFIG=MyCustomConfig` within emulator folder will do a lookup for the `freechips.rocketchip.system.MyCustomConfig` (lookup is done by SBT). That config is NOT required to reside specifically in `system/Configs.scala` file.
 * Rocket tiles are configured via `RocketTilesKey` and `RocketCrossingKey`. They both extends `Field[Seq[...]]` because each tile has its own config.
   * Actual layout of rocket tiles is done in `subsystem/RocketSubsystem.scala`, see `trait HasRocketTiles`.
   * Each of these config params has nested structure, so tweaking some embedded knob in partial config is done like this:
