@@ -26,7 +26,7 @@ class MyCustomConfig extends Config(new MyCustomPartialConfig ++ new BaseConfig)
 
 |Default name|Description|In-depth runtime details|
 |-|-|-|
-|site|entire config chain being used|For the example above that would be `MyCustomConfig` wrapped within `Config(ChainParameters(MyCustomConfig, EmptyParameters))`. It's usually used to fetch values of other keys.)|
+|site|entire config chain being used|For the example above that would be `MyCustomConfig` wrapped within `Config(ChainParameters(MyCustomConfig, EmptyParameters))`. It's usually used to fetch values of other keys.|
 |here|current partial config within configuration chain|For the example above, the partial function from `MyCustomPartialConfig` will be taken and wrapped within `PartialParameters`. Note that `MyCustomPartialConfig` instance itself **will not be reachable**, only its partial function is being passed here|
 |up|partial configs following current (and thus having lower priority) in configuration chain|Nested `ChainView`s of partial configs terminated with `TerminalView`. For the example above: `ChainView(BaseConfig, ChainView(EmptyParameters, TerminalView))`. It is usually used as `up(param, site)`, i.e. `site` is being passed explicitly|
 
