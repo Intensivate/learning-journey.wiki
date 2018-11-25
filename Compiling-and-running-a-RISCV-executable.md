@@ -1,15 +1,15 @@
-This page is about using Sodor to run custom C programs.
-The page linked here says how to clone sodor, compile the verilog, and run the test suite.
+This page is about compiling custom C programs and using Sodor to run them.
+The steps to successfully install `riscv-sodor` are given [here](https://github.com/librecores/riscv-sodor).
 
-This page says how to make your own program, compile it, and run it stand alone.
+After you have installed Sodor (including **all** [these](https://github.com/librecores/riscv-sodor#building-the-processor-emulators) steps) and RV32-compatible compiler (e.g. [this](https://github.com/librecores/riscv-sodor#alternative)), follow steps below to have Sodor simulator running a RISCV binary.
 
-==
-This is a minimal (i.e. each parameter is required) command to compile a RISCV executable for sodor:
+Assuming you have path to riscv64-unknown-elf-gcc in your PATH, [env](https://github.com/riscv/riscv-test-env/tree/master) and 
+[common](https://github.com/ucb-bar/riscv-benchmarks/tree/master/common) in your `pwd`, this minimal (i.e. each parameter is required) command will compile a RISCV executable for Sodor:
 
-    riscv64-unknown-elf-gcc -Ienv -static -std=gnu99 -mabi=ilp32 -march=rv32i -o helloworld.riscv helloworld.c common/syscalls.c common/crt.S -static -nostdlib -nostartfiles -lm -lgcc -T common/test.ld
-[env](https://github.com/riscv/riscv-test-env/tree/master)
-[common](https://github.com/ucb-bar/riscv-benchmarks/tree/master/common)
+    $ riscv64-unknown-elf-gcc -Ienv -static -std=gnu99 -mabi=ilp32 -march=rv32i -o ./path/to/helloworld.riscv ./path/to/helloworld.c ./common/syscalls.c ./common/crt.S -static -nostdlib -nostartfiles -lm -lgcc -T ./common/test.ld
 
-To run an executable in sodor emulator, fesvr and sodor must be built (see https://github.com/librecores/riscv-sodor#building-the-processor-emulators). After successful `make` step one can run `helloworld.riscv` inside emulator using this command:
+Note that `env` and `common` can be found in `riscv-tests` and `riscv-tests/benchmarks` respectively (these are submodules of `riscv-sodor`).
 
-    emulator/rv32_5stage/emulator +loadmem=path/to/helloworld.riscv
+After you have sucessfully built `riscv-sodor`, this will make Sodor simulator execute `helloworld.riscv` binary:
+
+    $ path/to/riscv-sodor/emulator/rv32_5stage/emulator +loadmem=path/to/helloworld.riscv
