@@ -6,7 +6,7 @@ After you have installed Sodor (including **all** [these](https://github.com/lib
 Assuming you have path to riscv64-unknown-elf-gcc in your PATH, [env](https://github.com/riscv/riscv-test-env/tree/master) and 
 [common](https://github.com/ucb-bar/riscv-benchmarks/tree/master/common) in your `pwd`, this minimal (i.e. each parameter is required) command will compile a RISCV executable for Sodor:
 
-    $ riscv64-unknown-elf-gcc -static -Ienv -std=gnu99 -mabi=ilp32 -march=rv32i -o ./path/to/helloworld.riscv ./path/to/helloworld.c ./common/syscalls.c ./common/crt.S -static -nostdlib -nostartfiles -lm -lgcc -T ./common/test.ld
+    $ riscv64-unknown-elf-gcc -Ienv -static -std=gnu99 -O2 -mabi=ilp32 -march=rv32i -o ./path/to/helloworld.riscv ./path/to/helloworld.c ./common/syscalls.c ./common/crt.S -static -nostdlib -nostartfiles -lm -lgcc -T ./common/test.ld
 
 Note that `env` and `common` can be found in `riscv-tests` and `riscv-tests/benchmarks` respectively (these are submodules of `riscv-sodor`).
 
