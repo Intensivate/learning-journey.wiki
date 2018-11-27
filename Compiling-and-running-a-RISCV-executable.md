@@ -1,7 +1,9 @@
 This page is about compiling custom C programs and using Sodor to run them.
+We recommend that this be done in a VM or container, because the tools for Sodor may collide with the tools for rocket-chip
+ 
 The steps to successfully install `riscv-sodor` are given [here](https://github.com/librecores/riscv-sodor).
 
-After you have installed Sodor (including **all** [these](https://github.com/librecores/riscv-sodor#building-the-processor-emulators) steps) and RV32-compatible compiler (e.g. [this](https://github.com/librecores/riscv-sodor#alternative)), follow steps below to have Sodor simulator running a RISCV binary.
+After you have installed Sodor (including **all** [these](https://github.com/librecores/riscv-sodor#building-the-processor-emulators) steps) and RV32-compatible compiler (e.g. [this](https://github.com/librecores/riscv-sodor#alternative)), follow steps below to have Sodor simulator run a RISCV binary.
 
 Assuming you have path to riscv64-unknown-elf-gcc in your PATH, [env](https://github.com/riscv/riscv-test-env/tree/master) and 
 [common](https://github.com/ucb-bar/riscv-benchmarks/tree/master/common) in your `pwd`, this minimal (i.e. each parameter is required) command will compile a RISCV executable for Sodor:
