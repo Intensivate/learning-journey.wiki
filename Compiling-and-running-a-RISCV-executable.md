@@ -3,7 +3,8 @@ We recommend that this be done in a VM or container, because the tools for Sodor
  
 The steps to successfully install `riscv-sodor` are given [here](https://github.com/librecores/riscv-sodor).
 
-After you have installed Sodor (including **all** [these](https://github.com/librecores/riscv-sodor#building-the-processor-emulators) steps) and RV32-compatible compiler (e.g. [this](https://github.com/librecores/riscv-sodor#alternative)), follow steps below to have Sodor simulator run a RISCV binary.
+After you have installed Sodor (including **all** [these](https://github.com/librecores/riscv-sodor#building-the-processor-emulators) steps) and RV32-compatible compiler (e.g. [this](https://github.com/librecores/riscv-sodor#alternative) or [this](https://gnu-mcu-eclipse.github.io/toolchain/riscv/)), follow steps below to have Sodor simulator run a RISCV binary. A quote from https://gnu-mcu-eclipse.github.io/toolchain/riscv/: 
+>don’t be confused by this unfortunate names. The 64 or 32 prefix attached to the architecture does not mean that the toolchain runs on 64-bit or 32-bit platforms only. It does not mean either that the compiler produces 64-bit or 32-bit RISC-V binaries.
 
 Assuming you have path to riscv64-unknown-elf-gcc in your PATH, [env](https://github.com/riscv/riscv-test-env/tree/master) and 
 [common](https://github.com/ucb-bar/riscv-benchmarks/tree/master/common) in your `pwd`, this minimal (i.e. each parameter is required) command will compile a RISCV executable for Sodor:
