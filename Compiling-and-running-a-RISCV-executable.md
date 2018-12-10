@@ -15,4 +15,6 @@ Note that `env` and `common` can be found in `riscv-tests` and `riscv-tests/benc
 
 After you have sucessfully built `riscv-sodor`, this will make Sodor simulator execute `helloworld.riscv` binary:
 
-    $ path/to/riscv-sodor/emulator/rv32_5stage/emulator +loadmem=path/to/helloworld.riscv
+    $ path/to/riscv-sodor/emulator/rv32_5stage/emulator +loadmem=/path/to/helloworld.riscv
+
+**N.B. path to +loadmem must be absolute. Simulator fails to find the executable otherwise.**
