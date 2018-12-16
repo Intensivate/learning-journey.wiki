@@ -38,3 +38,25 @@ We could take one complex code which encompasses many good chisel concepts and e
 write test bench
 * coming up -> https://github.com/ucb-bar/generator-bootcamp/issues/32
 * https://github.com/librecores/riscv-sodor/tree/master/src/test Memory related logic should make sense to a newbie even if that person has not gone through the rest of the project 
+
+## config in FireSim
+class FireSimRocketChipConfig extends Config(
+  new WithBootROM ++
+  new WithPeripheryBusFrequency(BigInt(3200000000L)) ++
+  new WithExtMemSize(0x400000000L) ++ // 16GB
+  new WithoutTLMonitors ++
+  new WithUARTKey ++
+  new WithNICKey ++
+  new WithBlockDevice ++
+  new WithRocketL2TLBs(1024) ++
+  new WithPerfCounters ++
+  new freechips.rocketchip.system.DefaultConfig)
+
+class WithNDuplicatedRocketCores(n: Int) extends Config((site, here, up) => {
+  case RocketTilesKey => List.tabulate(n)(i => up(RocketTilesKey).head.copy(hartId = i))
+})
+
+class FireSimRocketChipTracedConfig extends Config(
+  new WithTraceRocket ++ new FireSimRocketChipConfig)
+
+see https://github.com/firesim/firesim/blob/844ff9f761c187ebaf04699675bcb129ef2d51ee/sim/src/main/scala/firesim/TargetConfigs.scala#L81
