@@ -60,3 +60,7 @@ class FireSimRocketChipTracedConfig extends Config(
   new WithTraceRocket ++ new FireSimRocketChipConfig)
 
 see https://github.com/firesim/firesim/blob/844ff9f761c187ebaf04699675bcb129ef2d51ee/sim/src/main/scala/firesim/TargetConfigs.scala#L81
+
+## map example
+https://github.com/firesim/firesim/blob/844ff9f761c187ebaf04699675bcb129ef2d51ee/sim/src/main/scala/firesim/TargetConfigs.scala#L56
+   case RocketTilesKey => up(RocketTilesKey, site) map { r => r.copy(trace = true) }
