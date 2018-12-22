@@ -290,7 +290,7 @@ class ResetShiftRegister extends Module {
  
 Notice that reset value can actually be any value, simply replace the init value (0.U) and width (4.W) to appropriate values.
 
-Chisel also has an implict global reset signal that you can use in a when block. The reset signal is conveniently called reset and does not have to be declared. The shift register using this implict global reset now looks like:
+Chisel also has an implicit global reset signal that you can use in a when block. The reset signal is conveniently called reset and does not have to be declared. The shift register using this implict global reset now looks like:
 
 ```scala
 class ShiftRegister extends Module { 
