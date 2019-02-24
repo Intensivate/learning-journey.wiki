@@ -17,7 +17,7 @@ test:runMain examples.Launcher GCD --backend-name=verilator
 or b) from `bash`:
 
 ```scala
-./run-examples --backend-name=verilator
+./run-examples.sh --backend-name=verilator
 ```
 
 Either way, a number of files is generated in the `test_run_dir/examples/GCD/` directory. Among them the most interesting for us at this point are:
