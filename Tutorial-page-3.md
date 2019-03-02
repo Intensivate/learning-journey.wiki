@@ -587,7 +587,7 @@ For more advanced uses, tips, and tricks, please see the [Advanced Parametrizati
 
 ### 4.5 Built In Primitives
 
-Like other HDL, Chisel provides some very basic primitives. These are constructs that are built in to the Chisel compiler and come for free. The Reg, UInt, and Bundle classes are such primitives that have already been covered. Unlike Module instantiations, primitive do not require explicit connections of their io ports to use. Other useful primitive types include the Mem and Vec classes which will be discussed in a more advanced tutorial. In this tutorial, we explore the use of the Mux primitive.
+Like other HDL, Chisel provides some very basic primitives. These are constructs that are built in to the Chisel compiler and come for free. The Reg, UInt, and Bundle classes are such primitives that have already been covered. Unlike Module instantiations, primitive do not require explicit connections of their io ports to use. Other useful primitive types include the Mem and Vec classes which are discussed in an advanced page about [Memories In Chisel](https://github.com/Intensivate/learning-journey/wiki/Memories-in-Chisel). In this tutorial, we explore the use of the Mux primitive.
 
 ### 4.5.1 The Mux Class
 
