@@ -3,7 +3,7 @@ In chisel there are three different ways to specify a memory:
 
 1. Vector: Vec(DEPTH, Reg(Bits(width=WIDTH))) 
 2. SeqMem(DEPTH, WIDTH) 
-3. Mem(DEPTH, WIDTH)
+3. Mem(DEPTH, WIDTH) -- See [Mem keyword in Chisel](https://github.com/Intensivate/learning-journey/wiki/Mem-keyword-in-Chisel)
 
 -] The first — Chisel generates individual flip flops in verilog.
 
