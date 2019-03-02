@@ -1,9 +1,9 @@
 Memories in Chisel
 In chisel there are three different ways to specify a memory:
 
-# Vector: Vec(DEPTH, Reg(Bits(width=WIDTH))) 
-# SeqMem(DEPTH, WIDTH) 
-# Mem(DEPTH, WIDTH)
+1. Vector: Vec(DEPTH, Reg(Bits(width=WIDTH))) 
+2. SeqMem(DEPTH, WIDTH) 
+3. Mem(DEPTH, WIDTH)
 
 -] The first — Chisel generates individual flip flops in verilog.
 
