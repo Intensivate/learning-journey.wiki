@@ -1,6 +1,8 @@
 Chisel contains a primitive for memories called Mem. Using it, it is possible to construct multiported memory of either synchronous or asynchronous type. However, in general - it is not used to instantiate read-only memories - it is way simpler to just use a vector of constant literals.
 Mem general structure is given as:
-`val aMemory = Mem(size, type)`
+
+```scala
+val aMemory = Mem(size, type)```
 
 where size represents the memory size and type represents the data type of which the memory is composed of.
 Initial value of memory contents can not be specified, therefore please never assume anything about initial contents of the instantiated Mem.
