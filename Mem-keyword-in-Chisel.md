@@ -1,17 +1,27 @@
-Chisel contains a primitive for memories called Mem. Using it, it is possible to construct multiported memory of either synchronous or asynchronous type. However, in general - it is not used to instantiate read-only memories - it is way simpler to just use a vector of constant literals.
-Mem general structure is given as:
+Chisel contains a primitive for memories called `Mem`. Using it, it is possible to construct multiported memory of either synchronous or asynchronous type. However, in general - it is not used to instantiate read-only memories - it is way simpler to just use a vector of constant literals.
+`Mem` general structure is given as:
 
 ```scala
-val aMemory = Mem(size, type)```
+val aMemory = Mem(size, type)
+```
 
 where size represents the memory size and type represents the data type of which the memory is composed of.
-Initial value of memory contents can not be specified, therefore please never assume anything about initial contents of the instantiated Mem.
-Asynchronous read 128 entry memory of 32 bit UInt types is obtained as follows:
-`val asyncMemory = Mem(128, UInt(32.W))`
+
+Initial value of memory contents can not be specified, therefore please *never* assume anything about initial contents of the instantiated `Mem`.
+
+Asynchronous read 128 entry memory of 32 bit `UInt` types is obtained as follows:
+
+```scala
+val asyncMemory = Mem(128, UInt(32.W))
+```
 
 In the same way, synchronous memory of the same features is instantiated as follows:
-`val syncMemory = SyncReadMem(128, UInt(32.W))`
-Adding Write Ports
+
+```scala
+val syncMemory = SyncReadMem(128, UInt(32.W))
+```
+
+## Adding Write Ports
 
 Write ports are added to the Mem using the when block. This allows Chisel to infer a write port. Within the conditional block we specify the location and data for the write operation. General definition is as follows:
 `when (writeCondition) { `
