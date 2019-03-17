@@ -8,6 +8,8 @@ These examples have been taken from Sodor code, and from Rocket Chip code
 Scala things that show up in Rocket Chip, Cake Pattern, and Diplomacy:
 [[Trait, Sealed, and Multiple Inheritance]] -|- [[trait, with, Mixins]] -|- [[case class]] -|- [[final]] -|- [[Option]] -|- [[match and case]]
 
+[[Rocket Chip APIs]]
+
 [[L2 cache project]]
 
 [[Chisel Versions]]
