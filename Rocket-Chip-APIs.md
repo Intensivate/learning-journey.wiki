@@ -1,7 +1,7 @@
 
 List of APIs
 * Diplomacy
-* * High Level
-* * Low level usage details
+  * High Level Diplomacy view
+  * Low level details of using Diplomacy
 * Cake Pattern
 * 
