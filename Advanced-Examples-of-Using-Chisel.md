@@ -3,36 +3,34 @@ Now that the basics are covered, we take examples directly from Sodor and Rocket
 
 ## Advanced examples of chisel usage
 
-These examples have been taken from Sodor code, and from Rocket Chip code
+These examples have been taken from Sodor and Rocket Chip code
 
 Scala things that show up in Rocket Chip, Cake Pattern, and Diplomacy:
-[[Trait, Sealed, and Multiple Inheritance]] -|- [[trait, with, Mixins]] -|- [[case class]] -|- [[final]] -|- [[Option]] -|- [[match and case]]
+* [[Trait, Sealed, and Multiple Inheritance]]
+* [[trait, with, Mixins]]
+* [[case class]]
+* [[final]]
+* [[Option]]
+* [[match and case]]
 
-[Introduction to how to configure Rocket Chip](https://riscv.org/wp-content/uploads/2015/01/riscv-rocket-chip-tutorial-bootcamp-jan2015.pdf)
-
-[README of repository has directions to clone, install, build, and run rocket chip](https://github.com/freechipsproject/rocket-chip)
-
-[[Configuring RocketChip]]
-
-[[Rocket Chip APIs]]
-
-[[Chisel Versions]]
-
-[[Introduction to Rocket Chip code style]]
-
-[[LazyModule]]
-
-[[Cake pattern]]
-
-[[Diplomacy]]
-
-[[TileLink]]
+Rocket Chip
+* [Introduction to how to configure Rocket Chip](https://riscv.org/wp-content/uploads/2015/01/riscv-rocket-chip-tutorial-bootcamp-jan2015.pdf)
+* [README of repository has directions to clone, install, build, and run rocket chip](https://github.com/freechipsproject/rocket-chip)
+* [[Configuring RocketChip]]
+* [[Rocket Chip APIs]]
+* [[Introduction to Rocket Chip code style]]
+* * [[LazyModule]]
+* * [[Cake pattern]]
+* * [[Diplomacy]]
+* * [[TileLink]]
 
 [[Resource]] like `ResourceBinding` `ResourceMap` `ResourceString` aso
 
 [[Some Rocket Chip examples]]
 
 [[Parameterization]] as used in Sodor and Rocket Chip
+
+[[Chisel Versions]]
 
 [Outside site with helpful info about Rocket code](https://github.com/cnrv/rocket-chip-read)
 
