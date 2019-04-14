@@ -12,6 +12,8 @@ Scala things that show up in Rocket Chip, Cake Pattern, and Diplomacy:
 * [[final]]
 * [[Option]]
 * [[match and case]]
+* [[map function]]  
+
 
 Rocket Chip
 * [Introduction to how to configure Rocket Chip](https://riscv.org/wp-content/uploads/2015/01/riscv-rocket-chip-tutorial-bootcamp-jan2015.pdf)
@@ -23,27 +25,19 @@ Rocket Chip
 * * [[Cake pattern]]
 * * [[Diplomacy]]
 * * [[TileLink]]
+* * [[Parameterization]] as used in Sodor and Rocket Chip
+* * [[Resource]] like `ResourceBinding` `ResourceMap` `ResourceString` aso
 
-[[Resource]] like `ResourceBinding` `ResourceMap` `ResourceString` aso
+Some examples
+* [[Tabulate Example]]
+* [[Black Box Example]]
+* [[Some Rocket Chip examples]]
 
-[[Some Rocket Chip examples]]
-
-[[Parameterization]] as used in Sodor and Rocket Chip
-
-[[Chisel Versions]]
-
-[Outside site with helpful info about Rocket code](https://github.com/cnrv/rocket-chip-read)
-
-[[map function]]  
-
-[[Tabulate Example]]
-
-[[Black Box Example]]
-
-[[Multiple clock domains in Chisel]]
-
-[[L2 cache project]]
-
+Other stuff
+* [Outside site with possibly helpful info about Rocket code](https://github.com/cnrv/rocket-chip-read)
+* [[Chisel Versions]]
+* [[Multiple clock domains in Chisel]]
+* [[L2 cache project]]
 
 Comments on [[challenges of Object Oriented style]] of writing hardware definitions
 
