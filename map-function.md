@@ -25,3 +25,4 @@ Here is the result:
 1 << ('I' - 'A') | 1 << ('M' - 'A') | 1 << ('A' - 'A') | 1 << ('F' - 'A') | 1 << ('D' - 'A') | 1 << ('C' - 'A')`
 
 So, it subtracts the ASCII values, which generates a numerical distance between the characters.  Then it shifts a "1" to that value's bit position.  The result is an int that has a bit set for each character present in the string.
+
