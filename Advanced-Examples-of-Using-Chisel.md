@@ -34,7 +34,7 @@ Rocket Chip
 
 [Outside site with helpful info about Rocket code](https://github.com/cnrv/rocket-chip-read)
 
-[[map function]]  `val misa = BigInt(0) | isa_string.map(x => 1 << (x - 'A')).reduce(_|_)`
+[[map function]]  
 
 [[Tabulate Example]]
 
