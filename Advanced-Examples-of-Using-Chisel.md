@@ -8,7 +8,7 @@ These examples have been taken from Sodor code, and from Rocket Chip code
 Scala things that show up in Rocket Chip, Cake Pattern, and Diplomacy:
 [[Trait, Sealed, and Multiple Inheritance]] -|- [[trait, with, Mixins]] -|- [[case class]] -|- [[final]] -|- [[Option]] -|- [[match and case]]
 
-[Rocket Chip Tutorial](https://riscv.org/wp-content/uploads/2015/01/riscv-rocket-chip-tutorial-bootcamp-jan2015.pdf)
+[Tutorial on how to configure, build, and run benchmarks on Rocket Chip](https://riscv.org/wp-content/uploads/2015/01/riscv-rocket-chip-tutorial-bootcamp-jan2015.pdf)
 
 [[Configuring RocketChip]]
 
