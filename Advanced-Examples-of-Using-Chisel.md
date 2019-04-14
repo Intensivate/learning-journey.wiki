@@ -8,9 +8,11 @@ These examples have been taken from Sodor code, and from Rocket Chip code
 Scala things that show up in Rocket Chip, Cake Pattern, and Diplomacy:
 [[Trait, Sealed, and Multiple Inheritance]] -|- [[trait, with, Mixins]] -|- [[case class]] -|- [[final]] -|- [[Option]] -|- [[match and case]]
 
-[[Rocket Chip APIs]]
+[Rocket Chip Tutorial](https://riscv.org/wp-content/uploads/2015/01/riscv-rocket-chip-tutorial-bootcamp-jan2015.pdf)
 
-[[L2 cache project]]
+[[Configuring RocketChip]]
+
+[[Rocket Chip APIs]]
 
 [[Chisel Versions]]
 
@@ -40,7 +42,8 @@ Scala things that show up in Rocket Chip, Cake Pattern, and Diplomacy:
 
 [[Multiple clock domains in Chisel]]
 
-[[Configuring RocketChip]]
+[[L2 cache project]]
+
 
 Comments on [[challenges of Object Oriented style]] of writing hardware definitions
 
