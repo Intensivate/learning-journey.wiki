@@ -12,7 +12,8 @@ Scala things that show up in Rocket Chip, Cake Pattern, and Diplomacy:
 * [[final]]
 * [[Option]]
 * [[match and case]]
-* [[map function]]  
+* [[map function]]
+* [implicit parameters](https://docs.scala-lang.org/tour/implicit-parameters.html)
 
 
 Rocket Chip
