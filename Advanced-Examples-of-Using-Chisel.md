@@ -3,6 +3,9 @@ Now that the basics are covered, we take examples directly from Sodor and Rocket
 ## Full Chisel Book
 [Chisel book online](https://github.com/schoeberl/chisel-book)
 
+## Quick code testing
+[jupyter notebook to quickly test Chisel code snippets](https://mybinder.org/v2/gh/freechipsproject/chisel-bootcamp/master)
+
 ## Advanced examples of chisel usage
 
 These examples have been taken from Sodor and Rocket Chip code
