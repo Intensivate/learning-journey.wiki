@@ -1,5 +1,7 @@
 Now that the basics are covered, we take examples directly from Sodor and Rocket Chip code, and explain them, here.  This is a live wiki, continually expanding.  
 
+## Full Chisel Book
+[https://github.com/schoeberl/chisel-book](Chisel book online)
 
 ## Advanced examples of chisel usage
 
