@@ -11,7 +11,7 @@ Now that the basics are covered, we take examples directly from Sodor and Rocket
 These examples have been taken from Sodor and Rocket Chip code
 
 Scala things that show up in Rocket Chip, Cake Pattern, and Diplomacy:
-* [[uses of '=']]
+* [uses of '=>'](https://github.com/Intensivate/learning-journey/wiki/uses-of-right-arrow)
 * [[Trait, Sealed, and Multiple Inheritance]]
 * [[trait, with, Mixins]]
 * [[case class]]
