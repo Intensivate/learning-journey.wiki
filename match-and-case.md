@@ -19,3 +19,6 @@ final case class ResourceMap(value: Map[String, Seq[ResourceValue]], labels: Seq
 ```
 It's use results in 
  embedded `match` takes the result of the ResourceMap as an input.. and the result of the second match is actually the valu
+
+## pattern matching with case
+[pattern matching page](https://docs.scala-lang.org/tour/pattern-matching.html)
