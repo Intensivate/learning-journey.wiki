@@ -20,6 +20,7 @@ Scala things that show up in Rocket Chip, Cake Pattern, and Diplomacy:
 * [[match and case]]
 * [[map function]]
 * [implicit parameters](https://docs.scala-lang.org/tour/implicit-parameters.html) (just link to Scala, needs page that explains more hands-on style)
+* [uses of _](https://stackoverflow.com/questions/8000903/what-are-all-the-uses-of-an-underscore-in-scala)
 
 
 Rocket Chip
