@@ -35,3 +35,13 @@ After calling this line
 println(s"After deleting buf = $buf)
 ```
 we have: `After deleting buf = ArrayBuffer(12, 15)`
+
+Let's look on some [example of ArrayBuffer from p-rocket-chip](https://bitbucket.org/intensivate/p-rocket-chip/src/8f2b8c9f7f6eebb4833ac8ddcc39f3c7a2e67f88/src/main/scala/rocket/RocketCore.scala#lines-839)
+
+```scala
+private val reads = ArrayBuffer[(UInt,UInt)]() 
+```
+On this way we instantiate buffer which contains tuples (pairs) that holding two elements of chisel type UInt (unsigned integer). If we want [last element](https://bitbucket.org/intensivate/p-rocket-chip/src/8f2b8c9f7f6eebb4833ac8ddcc39f3c7a2e67f88/src/main/scala/rocket/RocketCore.scala#lines-845) of buffer just type:
+```scala
+reads.last
+```
