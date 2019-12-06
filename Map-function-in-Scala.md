@@ -1,4 +1,4 @@
-The scala map function converts one collection A to another B by applying a function to every element in A .
+The scala `map` function converts one collection A to another B by applying a function to every element in A .
 As per the Scala documentation, the definition of the map method is as follows:
 ```scala
 def map[B](f: (A) ⇒ B): Traversable[B]
@@ -17,11 +17,8 @@ Let's create a two lists, one list of integers and one of strings:
 val nums = List(1, 2, 3)
 val fruit = List("apple", "banana", "orange")
 ```
-
-scala> val numbers = List(1, 2, 3)
-numbers: List[Int] = List(1, 2, 3)
-
-scala> numbers.map((i: Int) => i * 2)
-res0: List[Int] = List(2, 4, 6)
-
+If we call map function like this:
+```scala
+val result = nums.map(fruit)
+```
 We see that we made list of three integers (1, 2 and 3) and call map function on that original list numbers. This operation returns another list with the doubled elements.
