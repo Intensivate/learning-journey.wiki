@@ -43,8 +43,10 @@ private val reads = ArrayBuffer[(UInt,UInt)]()
 ```
 On this way we instantiate buffer which contains tuples (pairs) that holding two elements of chisel type UInt (unsigned integer). If we want [last element](https://bitbucket.org/intensivate/p-rocket-chip/src/8f2b8c9f7f6eebb4833ac8ddcc39f3c7a2e67f88/src/main/scala/rocket/RocketCore.scala#lines-845) of buffer just type:
 ```scala
-val last = reads.last
+println("Last element of list is " + reads.last)
 ```
+Output is: `Last element of list is 15`
+
 All Array operations are available, though they are a little slower due to a layer of wrapping in the implementation. The new addition and removal operations are constant time on average, but occasionally require linear time due to the implementation needing to allocate a new array to hold the buffer’s contents.
 
 `Array* is a data structure which stores a fixed-size sequential collection of elements of the same type. It is used to store a collection of data, but it is often more useful to think of an array as a collection of variables of the same type.`
