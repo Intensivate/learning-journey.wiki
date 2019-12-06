@@ -39,7 +39,7 @@ we have: `After deleting buf = ArrayBuffer(12, 15)`
 
 ### P-rocket-chip example
 
-Let's look on some [example of ArrayBuffer from p-rocket-chip](https://bitbucket.org/intensivate/p-rocket-chip/src/8f2b8c9f7f6eebb4833ac8ddcc39f3c7a2e67f88/src/main/scala/rocket/RocketCore.scala#lines-839)
+Let's look on some example of ArrayBuffer from [p-rocket-chip](https://bitbucket.org/intensivate/p-rocket-chip/src/8f2b8c9f7f6eebb4833ac8ddcc39f3c7a2e67f88/src/main/scala/rocket/RocketCore.scala#lines-839)
 
 ```scala
 private val reads = ArrayBuffer[(UInt,UInt)]() 
