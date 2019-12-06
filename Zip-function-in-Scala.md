@@ -14,7 +14,7 @@ Let's create a two lists, one list of integers and one of strings:
 val nums = List(1, 2, 3)
 val fruit = List("apple", "banana", "orange")
 ```
-If we call zip method to merge two collections into a single one whichc will consist of pairs or elemnts as tuples
+Let's call zip method to merge two collections into a single one which will consist of pairs or elements as tuples
 ```scala
 val result : List[İnt, String)] = nums.zip(fruit)
 println(s"Resulting list = $result")
