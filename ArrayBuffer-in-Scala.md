@@ -1,4 +1,4 @@
-An `ArrayBuffer` is like an array, except that you can additionally add and remove elements from the beginning and end of the sequence. All Array operations are available, though they are a little slower due to a layer of wrapping in the implementation. The new addition and removal operations are constant time on average, but occasionally require linear time due to the implementation needing to allocate a new array to hold the buffer’s contents.
+An `ArrayBuffer` is like an `array*`, except that you can additionally add and remove elements from the beginning and end of the sequence. All Array operations are available, though they are a little slower due to a layer of wrapping in the implementation. The new addition and removal operations are constant time on average, but occasionally require linear time due to the implementation needing to allocate a new array to hold the buffer’s contents.
 
 To use an ArrayBuffer, you must first import it from the mutable collections package:
 ```scala
@@ -45,3 +45,4 @@ On this way we instantiate buffer which contains tuples (pairs) that holding two
 ```scala
 reads.last
 ```
+`array*` is a data structure which stores a fixed-size sequential collection of elements of the same type. It is used to store a collection of data, but it is often more useful to think of an array as a collection of variables of the same type.
