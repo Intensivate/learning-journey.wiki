@@ -15,10 +15,31 @@ Simply put, you can call the map function on your collection, pass it a function
 Let's create a two lists, one list of integers and one of strings:
 ```scala
 val nums = List(1, 2, 3)
-val fruit = List("apple", "banana", "orange")
 ```
 If we call map function like this:
 ```scala
-val result = nums.map(fruit)
+val result = nums.map((i: Int) => i * 2)
+println(s"Resulting list of numbers = $result")
 ```
-We see that we made list of three integers (1, 2 and 3) and call map function on that original list numbers. This operation returns another list with the doubled elements.
+Output would be: `Resulting list of numbers = List(2, 4, 6)`
+
+We see that this operation returns another list with the doubled elements.
+
+Let's create another list, this time list of strings
+```scala
+val fruit = List("apple", "banana", "orange")
+```
+We can call scala built in functions, something like this:
+```scala
+println(s"Original list: $fruit")
+val caps = fruit.map(_.capitalize)
+println(s"Capital first letter: $caps")
+val lengths = fruit.map(_.length)
+println(s"Lengths of strings: $lengths")
+```
+Output of this code is: 
+```
+Original list: List(apple, banana, orange)
+Capital first letter: List(Apple, Banana, Orange)
+Lengths of strings: List(5, 6, 6)
+```
