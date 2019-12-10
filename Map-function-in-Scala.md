@@ -27,29 +27,29 @@ We see that this operation returns another list with the doubled elements.
 
 Let's create another list, this time list of strings
 ```scala
-val fruit = List("apple", "banana", "orange")
+val str = List("one", "two", "three")
 ```
 We can call scala built in functions, something like this:
 ```scala
-println(s"Original list: $fruit")
-val caps = fruit.map(_.capitalize)
+println(s"Original list: $str")
+val caps = str.map(_.capitalize)
 println(s"Capital first letter: $caps")
-val lengths = fruit.map(_.length)
+val lengths = str.map(_.length)
 println(s"Lengths of strings: $lengths")
 ```
 Output of this code is: 
 ```
-Original list: List(apple, banana, orange)
-Capital first letter: List(Apple, Banana, Orange)
-Lengths of strings: List(5, 6, 6)
+Original list: List(one, two, three)
+Capital first letter: List(One, Two, Three)
+Lengths of strings: List(3, 3, 5)
 ```
 ### Example of using map and zip functions
 
 We will use two lists from last example:
 ```scala
-val map = (nums zip fruit).toMap
+val map = (nums zip str).toMap
 println(s"$map")
 ```
-Output will be: `Map(1 -> apple, 2 -> banana, 3 -> orange)`.
+Output will be: `Map(1 -> one, 2 -> two, 3 -> three)`.
 
-The (nums [zip](https://github.com/Intensivate/learning-journey/wiki/Zip-function-in-Scala) fruit) will actually produce a list of tuples, in our case it will be ((1, "apple"),(2, "banana"),(3, "orange")) and then, the toMap function will convert the list of tuples into Map by using the first value in the tuple as key and second value as value.
+The (nums [zip](https://github.com/Intensivate/learning-journey/wiki/Zip-function-in-Scala) fruit) will actually produce a list of tuples, in our case it will be ((1, "one"),(2, "two"),(3, "three")) and then, the toMap function will convert the list of tuples into Map by using the first value in the tuple as key and second value as value.
