@@ -43,13 +43,4 @@ Original list: List(one, two, three)
 Capital first letter: List(One, Two, Three)
 Lengths of strings: List(3, 3, 5)
 ```
-### Example of using map and zip functions
-
-We will use two lists from last example:
-```scala
-val map = (nums zip str).toMap
-println(s"$map")
-```
-Output will be: `Map(1 -> one, 2 -> two, 3 -> three)`.
-
-The (nums [zip](https://github.com/Intensivate/learning-journey/wiki/Zip-function-in-Scala) fruit) will actually produce a list of tuples, in our case it will be ((1, "one"),(2, "two"),(3, "three")) and then, the toMap function will convert the list of tuples into Map by using the first value in the tuple as key and second value as value.
+We need to distinguish between map() and Map(which is a collection of key/value pairs).
