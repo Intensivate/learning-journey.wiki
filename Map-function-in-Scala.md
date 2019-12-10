@@ -11,7 +11,7 @@ Important points about map method:
 
 Simply put, you can call the map function on your collection, pass it a function, or an anonymous function, and transform each element of the collection.
 
-### Basic example
+### Basic examples
 Let's create a two lists, one list of integers and one of strings:
 ```scala
 val nums = List(1, 2, 3)
@@ -43,3 +43,13 @@ Original list: List(apple, banana, orange)
 Capital first letter: List(Apple, Banana, Orange)
 Lengths of strings: List(5, 6, 6)
 ```
+### Example of using map and zip functions
+
+We will use two lists from last example:
+```scala
+val map = (nums zip fruit).toMap
+println(s"$map")
+```
+Output will be: `Map(1 -> apple, 2 -> banana, 3 -> orange)`.
+
+The (nums [zip](https://github.com/Intensivate/learning-journey/wiki/Zip-function-in-Scala) fruit) will actually produce a list of tuples, in our case it will be ((1, "apple"),(2, "banana"),(3, "orange")) and then, the toMap function will convert the list of tuples into Map by using the first value in the tuple as key and second value as value.
