@@ -1,3 +1,4 @@
+### About map 
 The scala `map` function converts one collection A to another B by applying a function to every element in A .
 As per the Scala documentation, the definition of the map method is as follows:
 ```scala
