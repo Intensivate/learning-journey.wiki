@@ -8,9 +8,8 @@ Important points about zip method:
 As per the Scala documentation, the definition of the zip method is as follows:
 ```scala
 def zip[B](that: GenIterable[B]): Iterable[(A, B)]
-
-###Basic example
 ```
+###Basic example
 Let's create a two lists, one list of integers and one of strings:
 ```scala
 val nums = List(1, 2, 3)
