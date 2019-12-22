@@ -1,3 +1,4 @@
+### About ArrayBuffer
 An `ArrayBuffer` is like an `Array*`, except that you can additionally add and remove elements from the beginning and end of the sequence. 
 
 To use an ArrayBuffer, you must first import it from the mutable collections package:
