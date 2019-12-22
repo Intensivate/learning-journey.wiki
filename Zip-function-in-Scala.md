@@ -1,3 +1,4 @@
+### About zip
 The scala `zip` method takes another collection as parameter and will merge its elements with the elements of the current collection to create a new collection consisting of pairs or tuple elements from both collections.
 
 Important points about zip method:
