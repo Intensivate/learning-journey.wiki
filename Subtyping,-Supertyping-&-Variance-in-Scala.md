@@ -113,4 +113,5 @@ It defines some class `Class1` which takes a covariant class type argument `C` t
 
 # References
 [1] "Upper Type Bounds", Scala Documentation. [Online]. Available: https://docs.scala-lang.org/tour/upper-type-bounds.html.
+
 [2] "Variances", Scala Documentation. [Online]. Available: https://docs.scala-lang.org/tour/variances.html.
