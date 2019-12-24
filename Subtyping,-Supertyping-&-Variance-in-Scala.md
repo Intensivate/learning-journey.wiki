@@ -2,10 +2,11 @@ Assuming you are already familiar with the basics of Objected Oriented Programmi
 
 `class Class1[+C <: Class2]{...}`
 
-To illustrate this syntax, we need to introduce two main concepts: Subtyping & Variance.
+To illustrate this syntax, we need to introduce two main concepts: **subtyping** & **covariance**. We also introduce closely related concepts, such as **supertyping**, **contravariance** and **invariance**.
 
-# Subtyping
+# Upper & Lower Bounds
 
+## Subtyping
 If we have two classes A and B, such that `A <: B`, then A is said to be a _**subtype**_ of B. It is also conventional to say that B is an _**upper bound**_ to A.
 
 ### Example
