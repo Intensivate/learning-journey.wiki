@@ -14,7 +14,7 @@ In the following pages we provide Cake Pattern examples and explanations based o
 
 ### Table of contents:
 1. [[Lazy Modules]]
-1. [[Outer and Inner == "Cake Pattern]]
+1. [[Outer and Inner]]
 1. [[Traits]]
 1. [[RocketTile]]
 1. [[Documenting Code]]
