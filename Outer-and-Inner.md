@@ -17,25 +17,27 @@ Here we will see the bare essentials of inner and outer -- but this is an incomp
 //This is the outer class
 class Example1TileModule(implicit p: Parameters) extends LazyModule {
 
-    //When creating a class (module) that has a TL connection, there is special code that is in a library and has to be pulled in.
-    // This special code is what participates in Diplomacy negotiations and this special code implements the actual TL wires. 
-    // Below, TLClientNode is the name of this special code (there are a few other types of such special code in the TL library).  
-    // It will generate verilog, and the verilog wires of the TL channels will be wired to the verilog generated from TLClientNode.
-    //It is weird syntax because of Scala language mechanics. Use "Seq" to package multiple parameters that are passed to
-    // TLClientNode.  Best to just copy-paste and follow the pattern.
+    // When creating a class (module) that has a TL connection, there is special code that is in a library
+    // and has to be pulled in. This special code is what participates in Diplomacy negotiations and this
+    // special code implements the actual TL wires. Below, TLClientNode is the name of this special code
+    // (there are a few other types of such special code in the TL library). It will generate verilog, and
+    // the verilog wires of the TL channels will be wired to the verilog generated from TLClientNode.
+    // It is weird syntax because of Scala language mechanics. Use "Seq" to package multiple parameters 
+    // that are passed to TLClientNode. Best to just copy-paste and follow the pattern.
+
     val Node0 = TLClientNode(Seq(TLClientPortParameters(
         Seq(TLClientParameters(
-            name = "IdentifierForThisTLConnection",  //shows up when Diplomacy reports an error
-            sourceId = IdRange(0, 1)))))) // says at most 1 TL transaction can be outstanding (in-flight) on this TL connection,
-                                          // increase if want more
+            name = "IdentifierForThisTLConnection",  // shows up when Diplomacy reports an error
+            sourceId = IdRange(0, 1)))))) // says at most 1 TL transaction can be outstanding (in-flight) 
+                                          // on this TL connection, increase if want more
  
-    //Instantiate the inner module!  By instantiating here, the inner module can create Chisel wires to node0
+    // Instantiate the inner module! By instantiating here, the inner module can create Chisel wires to node0
     lazy val module = new ExampleTileModuleImp(this) 
 
-    //Note, this all that you put in outer module!!  All logic, wires, etc go inside inner module.
+    //Note, this all that you put in outer module!! All logic, wires, etc go inside inner module.
 }
 
-//This is the inner class.  This is where the RTL behavior code goes.
+// This is the inner class. This is where the RTL behavior code goes.
 class Example1TileModuleImp (outer: ExampleTileModule) extends LazyModuleImp(outer) {
     val (tl0, edge0) = outer.dmanode0.out(0)
     val addrBits0 = edge0.bundle.addressBits
