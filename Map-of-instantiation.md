@@ -2,7 +2,7 @@
 ***
 ## Map of instantiation
 
-![](images/mixinmap.png)
+![](images/mapofinstantiation.png)
 
 ***
 [Previous](Mixin-map)&nbsp;[ToC](Cake-Pattern-Figs-ToC)&nbsp;[Top](Map-of-instantiation)&nbsp;The end
