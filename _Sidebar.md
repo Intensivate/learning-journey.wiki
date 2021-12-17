@@ -26,6 +26,7 @@ List of pages (incl reference pages not in the journey)
   * [[efficient circuits generated from Chisel]]
   * [[Parameterization]]
   * [[Chisel Versions]]
+  * [[Cake Pattern Figs ToC]]
 * [[Sodor]]
 
 * [[Work in progress page]]
