@@ -1,4 +1,4 @@
-[Previous](Cake-Pattern-Figs-ToC)&nbsp;[ToC](Cake-Pattern-Figs-ToC)&nbsp;[Next](Outer-and-Inner)
+[Previous](Lazy-Modules)&nbsp;[ToC](Cake-Pattern-Figs-ToC)&nbsp;[Next](Traits)
 ***
 ## Outer and Inner == "Cake Pattern"
 
@@ -50,4 +50,4 @@ class Example1TileModuleImp (outer: ExampleTileModule) extends LazyModuleImp(out
 }
 ```
 ***
-[Previous](Cake-Pattern-Figs-ToC)&nbsp;[ToC](Cake-Pattern-Figs-ToC)&nbsp;[Top of page](Outer-and-Inner)&nbsp;[Next](Outer-and-Inner)
+[Previous](Lazy-Modules)&nbsp;[ToC](Cake-Pattern-Figs-ToC)&nbsp;[Top of page](Outer-and-Inner)&nbsp;[Next](Traits)
