@@ -1,4 +1,4 @@
-[Previous](Cake-Pattern-Figs-ToC)&nbsp;[Top](Cake-Pattern-Figs-ToC)&nbsp;[Next](Outer-and-Inner)
+[Previous](Cake-Pattern-Figs-ToC)&nbsp;[ToC](Cake-Pattern-Figs-ToC)&nbsp;[Next](Outer-and-Inner)
 
 ## Lazy Modules
 
@@ -71,4 +71,4 @@ class TestNumber1()(implicit p: Parameters) extends Module {
 ```
 ![](images/lazymodules.png)
 ***
-[Previous](Cake-Pattern-Figs-ToC)&nbsp;[Top](Cake-Pattern-Figs-ToC)&nbsp;[Next](Outer-and-Inner)
+[Previous](Cake-Pattern-Figs-ToC)&nbsp;[ToC](Cake-Pattern-Figs-ToC)&nbsp;[Top of page](Lazy-Modules)&nbsp;[Next](Outer-and-Inner)
