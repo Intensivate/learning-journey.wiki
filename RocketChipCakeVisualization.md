@@ -1,1 +1,1 @@
-![Visual of Rocket Chip](https://drive.google.com/file/d/1jtFSU9VQohEug2YQR6rDWGM58TaGDhr9/view?usp=sharing)
+![Visual of Rocket Chip](https://drive.google.com/file/d/1ivZRDKn6LxhtT0m8dvTrBeCOFH-1nZJA/view?usp=sharing)
