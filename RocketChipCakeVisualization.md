@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/1jtFSU9VQohEug2YQR6rDWGM58TaGDhr9/view?usp=sharing)
+![Visual of mixin structure of rocket chip](https://drive.google.com/file/d/1jtFSU9VQohEug2YQR6rDWGM58TaGDhr9/view?usp=sharing)
