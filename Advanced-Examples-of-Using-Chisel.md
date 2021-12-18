@@ -29,10 +29,11 @@ Rocket Chip
 * [[Configuring RocketChip]]
 * [[Rocket Chip APIs]]
 * [[Introduction to Rocket Chip code style]]
+* * [[TileLink]]
 * * [[LazyModule]]
 * * [[Cake pattern]]
 * * [[Diplomacy]]
-* * [[TileLink]]
+* * [[RocketChipCakeVisualization]]
 * * [[Parameterization]] as used in Sodor and Rocket Chip
 * * [[Resource]] like `ResourceBinding` `ResourceMap` `ResourceString` aso
 
