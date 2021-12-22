@@ -4,7 +4,7 @@
 
 Now it’s time to do the actual task of a front-end digital designer – write some RTL. We do that in a class that extends Chisel `Module` and, hance, its name ends with `ChiselModule`. This is where the actual implementation of the digital circuit we are designing is living. The class has to be parameterized in order to be consistent with the above `Params` class.
 
-Inclusion of the H`asJustReadIO` mixin using the `with` keyword is an elegant way to get the `io` bundle in; this is equivalent to using `extends`, i.e. inheritance relation. The rest of the class body, related to concepts such as `val`, `RegInit`, `:=` operator, etc. are basic Chisel, so refer to the first pages of the Learning Journey to get that explained.
+Inclusion of the `HasJustReadIO` mixin using the `with` keyword is an elegant way to get the `io` bundle in; this is equivalent to using `extends`, i.e. inheritance relation. The rest of the class body, related to concepts such as `val`, `RegInit`, `:=` operator, etc. are basic Chisel, so refer to the first pages of the Learning Journey to get that explained.
 
 ```
 class JustReadMMIOChiselModule(val w: Int) extends Module
