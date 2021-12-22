@@ -29,4 +29,4 @@ Testing consists of two phases:
 
 **Our task is to design a circuit that enters value 230 (unsigned integer) to a location in the memory of the main processor (rocket in SoC) and we select to do it in the form of an MMIO.** Since the widget puts a value into the host memory, the operation that the host (involuntarily) performs is reading – hence the name of the widget: *JustRead*.
 ***
-[Previous](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Top](Project-Task)&nbsp;|&nbsp;[Next](Parameters-and-Keys)
+[Previous](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Top](Parameters-and-Keys)&nbsp;|&nbsp;[Next](IO-ports)
