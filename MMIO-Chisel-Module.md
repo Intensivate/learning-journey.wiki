@@ -1,4 +1,4 @@
-[Previous](IO-ports)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Next](MMIO-TileLink)
+[Previous](IO-ports)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Next](Memory-Mapping)
 ***
 ## Chisel Module
 
@@ -25,4 +25,4 @@ In **Fig. MMIO.2** the items related to the digital circuit are painted blue and
 
 _**Fig. MMIO.2.**  Widget circuit code in blue_
 ***
-[Previous](IO-ports)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Top](MMIO-Chisel-Module)&nbsp;|&nbsp;[Next](MMIO-TileLink)
+[Previous](IO-ports)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Top](MMIO-Chisel-Module)&nbsp;|&nbsp;[Next](Memory-Mapping)
