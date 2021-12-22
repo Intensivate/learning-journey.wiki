@@ -10,7 +10,7 @@ class JustReadIO(val w:Int) extends Bundle {
 ```
 this should actually be familiar from the first pages of the Learning Journey. Our widget has only one port, output oriented, of `unsigned int` type and its width is parameterized by the parameter we defined back at the top, in the `Params` case class. For explanations on ports, bundles, or how unique ports are defined or parameterized, check earlier tutorials.
 
-The second level in ports specification is dictated by the overall structure of chipyard/RocketChip and Chisel projects in general. They use traits (mixins) a lot. So, to follow that terminology we need to wrap the bundle we just created into a trait – its naming has to follow a certain convention: **we get the name by prefixing the name of our project with `Has` and suffixing it with `IO`. Hence:
+The second level in ports specification is dictated by the overall structure of chipyard/RocketChip and Chisel projects in general. They use traits (mixins) a lot. So, to follow that terminology we need to wrap the bundle we just created into a trait – its naming has to follow a certain convention: **we get the name by prefixing the name of our project with `Has` and suffixing it with `IO`**. Hence:
 ```
 trait HasJustReadIO extends BaseModule {
 	val w: Int
