@@ -19,10 +19,10 @@ The latter two files serve to plug what we create in the former file to the rest
 
 Testing consists of two phases:
 * First, we need to create a *simulator*. Managing to do that, we have confirmed that
-*.* our Chisel is syntactically correct,
-*.* the circuit makes sense (it’s feasible as a digital system),
-*.* the peripheral is correctly interconnected with the rest of the SoC
-*.* the whole SoC is successfully translated to Verilog and Verilog again to C++
+ * our Chisel is syntactically correct,
+ * the circuit makes sense (it’s feasible as a digital system),
+ * the peripheral is correctly interconnected with the rest of the SoC
+ * the whole SoC is successfully translated to Verilog and Verilog again to C++
 * next, we need a program, a piece of software that we will write in either C or RISCV assembly and compile and run bare metal, i.e. directly on the simulator we created
 
 ### The task
