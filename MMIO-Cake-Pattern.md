@@ -24,7 +24,7 @@ trait CanHavePeripheryJustRead { this: BaseSubsystem =>
 	val justread = p(JustReadKey) match { 	
 		case Some(params) => { 				
 			val justread = LazyModule(new JustReadTL(params, pbus.beatBytes)(p))
-			pbus.toVariableWidthSlave(Some(portName)) { justread.node } // ovo ".node" je TL NODE
+			pbus.toVariableWidthSlave(Some(portName)) { justread.node } 
 			// i to je ono sto povezujemo na RocketChip TL magistralu
 			Some(justread)
 		}
@@ -32,6 +32,8 @@ trait CanHavePeripheryJustRead { this: BaseSubsystem =>
 	}
 }
 ```
+The `node` in the above code snippet is the TileLink **node** of `JustReadTL` that is instantiated in `val justread`.
+
 We pass the `JustReadKey` to `p`, and then two things can happen:
 * if the `p` returns `params` successfully, the implementation of our complete widget (`JustReadTL`) is instantiated and its TileLink connector (called “**node**”) is used to connect the widget, or
 * if the `p` fails `null` is returned and there’s no implementation, no connection.
