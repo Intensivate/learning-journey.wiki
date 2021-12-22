@@ -16,6 +16,7 @@ Once `p-chipyard` is confirmed to be running successfully by all three tests (ex
 * [[IO ports]]
 * [[Trait (Mixin)]]
 * [Chisel Module (the actual circuit)](MMIO-Chisel-Module)
+* [[Memory Mapping]]
 * [Connecting to TileLink](MMIO-TileLink)
 * [Cake Pattern](MMIO-Cake-Pattern) 
 
