@@ -1,4 +1,4 @@
-[Previous](Adding-an-MMIO-Peripheral)&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;[Next](Parameters-and-Keys)
+[Previous](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Next](Parameters-and-Keys)
 ***
 ## Project Task
 
