@@ -21,9 +21,10 @@ The first level (bundle) is hardware, i.e. wiring in Chisel land, and the second
 
 There’s one more thing related to ports, but we’ll get back to that a bit later.
 
-For now, let's look back at what was done and try visualizing the project so far as shown in Fig. MMIO.1.
+For now, let's look back at what was done and try visualizing the project so far as shown in **Fig. MMIO.1**.
 &nbsp;
 ![](images/mmio/trait-io.png)
+
 _**Fig. MMIO.1.** Parameters, Key and IO ports (Bundle and trait) written_
 ***
 [Previous](Parameters-and-Keys)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Top](IO-ports)&nbsp;|&nbsp;[Next](MMIO-Chisel-Module)
