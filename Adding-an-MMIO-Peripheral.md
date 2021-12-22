@@ -3,7 +3,7 @@
 ## Prerequisites
 
 To make sense from this tutorial, familiarity with the following is required:
-1. basic understanding of the Chisel language - we advise you take the [Learning Journey](), that will bring you up to speed very quickly
+1. basic understanding of the Chisel language - we advise you take the [Learning Journey](https://github.com/Intensivate/learning-journey), that will bring you up to speed very quickly
 1. working installation of [chipyard](https://github.com/ucb-bar/chipyard). While this should work with newer versions of `chipyard`, possibly with adaptations in the outer (in relation to the widget) configurations, we recommend you stick with the version of `chipyard` we’ve branched off a while back – it may be found at Intensivate’s public repository under the name [p-chipyard](https://bitbucket.org/intensivate/p-chipyard.git) - we provide detailed instructions on how to get it going [here](Install-p-chipyard).
 1. while waiting for `p-chipyard` to set up (it will take a while), read the [Introduction to Cake Pattern](Cake-Pattern-Figs-ToC)
 
