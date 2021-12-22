@@ -17,7 +17,7 @@ Now, this project is shown in **Fig. MMIO.4**, below.
 
 ![](images/mmio/tilelink.png)
 
-_**Fig. MMIO.4**. TileLink Register Router (TileLink wrapper around our `TopModule`) in green_
+_**Fig. MMIO.4**. TileLink Register Router (TileLink wrapper around our `TopModule`) in purple_
 
 ***
 [Previous](Memory-Mapping)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Top](MMIO-TileLink)&nbsp;|&nbsp;[Next](MMIO-Cake-Pattern)
