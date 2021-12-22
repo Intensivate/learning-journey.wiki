@@ -4,7 +4,8 @@
 
 ### Introduction
 
-MMIO stands for memory-mapped input output, so the name explains the concept – it’s a digital subsystem that takes it’s eventual inputs from locations in the memory of the host digital system, such as a processor, and writes its outputs (one at least is mandatory) again to locations in the memory of the host. MMIO peripheral, digital subsystem, circuit and **widget** are all synonyms within this document, whereas we will be mostly using the word **widget**, as that seems to be the most common term in the RISCV/Chisel/Rocket-chip/UC Berkeley vocabulary. 
+MMIO stands for memory-mapped input output, so the name explains the concept – it’s a digital subsystem that allows interacting with devices by using Ld and St instructions.  It pretends the devices are in the memory, but they're actually not.  That is just a convenient way to write code to interact with them.  
+Note that when you read Berkeley docs, they have a habit of disregarding the value of names, and often make unfortunate choices for names that cause confusion.  "Widget" is one of these cases.  Old Berkeley docs used "widget" in the context of FireSim to refer to RTL that is added to FPGA in order to connect the device under test to the FireSim main simulation loop running on the Host.  Then, Berkeley also used the same word "widget" as a generic term for MMIO peripheral, digital subsystem, and circuit in the RISCV/Chisel/Rocket-chip/chipyard/UC Berkeley documents.  We will refer to such things by their actual name.  If we need to refer to the class of things that one puts on an SoC, we use the term "SoC subsystem" or "component". 
 
 ![](mmio-rocket-chip.png)
 
