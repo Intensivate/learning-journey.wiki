@@ -28,11 +28,20 @@ Testing consists of two phases:
 
 ### The task
 
-**Our task is to design a circuit that responds to the CPU with the value 230 (unsigned integer), when the CPU performs a Ld on the address 2000.
-We write RTL for MMIO. Wrap that into TL and Cake
+**Our task is to design a circuit that responds to the CPU with the value 230 (unsigned integer), when the CPU performs a Ld on the address 2000.**
+
+We write RTL of the circuit that responds with the value 230. 
+
+Wrap that into TL and Cake.
+
+We leverage a TL node type that automatically adds the MMIO logic, which is the logic that recognizes the address produced by the CPU and routes that to the RTL we attached via TL.
+
 Create simulator with that witin rocket-chip
+
 Run binary (riscv compiles .c program) on that simulator
+
 Program reads value that the MMIO puts to appropriate address.
-** We also need to write a prog performs is reading – hence the name of the widget: *JustRead*.
+
+We also need to write a prog performs is reading – hence the name of the widget: *JustRead*.
 ***
 [Previous](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Top](Parameters-and-Keys)&nbsp;|&nbsp;[Next](IO-ports)
