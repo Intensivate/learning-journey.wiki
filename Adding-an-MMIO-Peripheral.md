@@ -16,8 +16,9 @@ Once `p-chipyard` is confirmed to be running successfully by all three tests (ex
 * [[IO ports]] - a `Bundle` and a `trait`
 * [Chisel Module (the actual circuit)](MMIO-Chisel-Module)
 * [[Memory Mapping]]
-* [Connecting to TileLink](MMIO-TileLink)
+* [Enabling TileLink](MMIO-TileLink)
 * [Cake Pattern](MMIO-Cake-Pattern) 
+* [Final Remarks](MMIO-Final-Remarks)
 
 ***
 [Next](MMIO-Project-Task)
