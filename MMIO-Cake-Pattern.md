@@ -1,4 +1,4 @@
-[Previous](MMIO-TileLink)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Next](MMIO-Final-Remarks)
+[Previous](MMIO-TileLink)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Next](MMIO-Verification)
 ***
 ## Cake Pattern
 
@@ -49,4 +49,4 @@ Final state of this project is shown in **Fig. MMIO.5**.
 _**Fig. MMIO.4**. Inner and outer twin (Cake Pattern) in green_
 
 ***
-[Previous](MMIO-TileLink)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Top](MMIO-Cake-Pattern)&nbsp;|&nbsp;[Next](MMIO-Final-Remarks)
+[Previous](MMIO-TileLink)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Top](MMIO-Cake-Pattern)&nbsp;|&nbsp;[Next](MMIO-Verification)
