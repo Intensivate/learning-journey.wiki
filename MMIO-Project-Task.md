@@ -31,11 +31,10 @@ Testing consists of two phases:
 
 **Our task is to design a circuit that responds to the CPU with the value 230 (unsigned integer), when the CPU performs a Ld on the address 2000.** Here's an overview of what's to be done:
 * We write RTL of the circuit that responds with the value 230. 
-* Wrap that into TileLink and Cake Pattern, i.e. we leverage a TL node type that automatically adds the MMIO logic, which is the logic that recognizes the address produced by the CPU and routes that to the RTL we attached via TL.
-* Create simulator with that within rocket-chip
-* Run binary (riscv compiled .c program) on that simulator
-* Program reads value that the MMIO puts to appropriate address.
+* Wrap that RTL into Chisel code for TileLink and Cake Pattern, i.e. we leverage a TL node type that automatically adds the MMIO logic, which is the logic that recognizes the address produced by the CPU and routes that to the RTL we attached via TL.
+* Get familiar with the rocket-chip infrastructure for generating a verilog file and simulator that with Verilator, and have the simulator run a C program bare metal.
+* Write and compile a C program that loads from address 0x2000 and prints the value received, called *JustRead*.
+* Run that program in the simulation environment
 
-We also need to write a program that performs the reading – hence the name of the widget: *JustRead*.
 ***
 [Previous](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Top](Parameters-and-Keys)&nbsp;|&nbsp;[Next](IO-ports)
