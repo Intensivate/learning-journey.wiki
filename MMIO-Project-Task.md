@@ -29,7 +29,7 @@ Testing consists of two phases:
 
 ### The task
 
-**Our task is to design a circuit that responds to the CPU with the value 230 (unsigned integer), when the CPU performs a Ld on the address 2000.** Here's an overview of what's to be done:
+**Our task is to design a circuit that responds to the CPU with the value 230 (unsigned integer), when the CPU performs a Ld on the address 0x2000.** Here's an overview of what's to be done:
 * We write RTL of the circuit that responds with the value 230. 
 * Wrap that RTL into Chisel code for TileLink and Cake Pattern, i.e. we leverage a TL node type that automatically adds the MMIO logic, which is the logic that recognizes the address produced by the CPU and routes that to the RTL we attached via TL.
 * Get familiar with the rocket-chip infrastructure for generating a verilog file and simulator that with Verilator, and have the simulator run a C program bare metal.
