@@ -18,7 +18,7 @@ Once `p-chipyard` is confirmed to be running successfully by all three tests (ex
 * [[Memory Mapping]]
 * [Enabling TileLink](MMIO-TileLink)
 * [Cake Pattern](MMIO-Cake-Pattern)
-* [[Including the Peripheral into the SoC]] <== TBD
+* [[Mix in the MMIO Peripheral]]
 * [Verification](MMIO-Verification) <== TBD (show de-assembled code and discuss)
 * [Final Remarks](MMIO-Final-Remarks) <== TBD (show what's wrapped into what, the onion diagram and ask that input port is added and an incrementor circuit is made)
 
