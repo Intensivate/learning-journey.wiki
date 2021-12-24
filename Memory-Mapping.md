@@ -12,7 +12,7 @@ trait JustReadTopIO extends Bundle {
 }
 ```
 
-The `ready` signal is provided to the `TopModule` (`val io: JustReadTopIO). The `TopModule` extends (i.e. inheriting from) `HasRegMap` and it also gets the parameters (def params: JustReadParams`). Then we instantiate the `ChiselModule`, i.e. the actual circuit. We can think of this as if the `TopModule` represents a wrapper around the `ChiselModule`.
+The `ready` signal is provided to the `TopModule` (`val io: JustReadTopIO`). The `TopModule` extends (i.e. inheriting from) `HasRegMap` and it also gets the parameters (def params: JustReadParams`). Then we instantiate the `ChiselModule`, i.e. the actual circuit. We can think of this as if the `TopModule` represents a wrapper around the `ChiselModule`.
 
 We put the result of the circuit into a register (`isJustRead` in the below code snippet) and then finally we map that register to the memory location (stored in `params.address`) using `regmap` construct. The register is mapped to a location defined in the `Params` class plus the offset (in this case `0x00`, so no offset) given within the `regmap`:
 ```
