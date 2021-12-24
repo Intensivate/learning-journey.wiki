@@ -51,6 +51,6 @@ class JustReadTLRocketConfig extends Config(
   new freechips.rocketchip.subsystem.WithCoherentBusTopology ++
   new freechips.rocketchip.system.BaseConfig)
 ```
-
+Save All, lock and load. Let’s see how all that hums together in the next page.
 ***
 [Previous](MMIO-Cake-Pattern)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Top](Mix-in-the-MMIO-Peripheral)&nbsp;|&nbsp;[Next](MMIO-Verification)
