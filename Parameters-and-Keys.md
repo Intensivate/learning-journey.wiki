@@ -41,4 +41,4 @@ The second thing is the `Key` – again we suffix the `Key` to the name of the p
 case object JustReadKey extends Field[Option[JustReadParams]](None)
 ```
 ***
-[Previous](MMMIO-Project-Task)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Top](Parameters-and-Keys)&nbsp;|&nbsp;[Next](IO-ports)
+[Previous](MMIO-Project-Task)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Top](Parameters-and-Keys)&nbsp;|&nbsp;[Next](IO-ports)
