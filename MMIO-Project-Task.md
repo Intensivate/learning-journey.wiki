@@ -37,4 +37,4 @@ Testing consists of two phases:
 * Run that program in the simulation environment
 
 ***
-[Previous](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Top](Parameters-and-Keys)&nbsp;|&nbsp;[Next](IO-ports)
+[Previous](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[ToC](Adding-an-MMIO-Peripheral)&nbsp;|&nbsp;[Top](MMIO-Project-Task)&nbsp;|&nbsp;[Next](Parameters-and-Keys)
