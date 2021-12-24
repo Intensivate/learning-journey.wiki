@@ -4,7 +4,7 @@
 
 To complete the periphery, we need a wrapper that makes our widget TileLink ready, hence `TL` in the name of the class. This wrapper is created by extending one of the TileLink standard nodes, called [Register Router](https://chipyard.readthedocs.io/en/latest/TileLink-Diplomacy-Reference/Register-Router.html#). 
 
-It takes the address from our `Params` class and constructs the **bundle** primarily extending `TLRegBundle`, but with JustReadTopIO` as a mixin; it also constructs the **module**, again primarily extending `TLRegModule`, but with `JustReadModule` as a mixin. 
+It takes the address from our `Params` class and constructs the **bundle** primarily extending `TLRegBundle`, but **with** `JustReadTopIO` as a mixin; it also constructs the **module**, again primarily extending `TLRegModule`, but **with** `JustReadModule` as a mixin. 
 ```
 class JustReadTL(params: JustReadParams, beatBytes: Int)(implicit p: Parameters)
 	extends TLRegisterRouter(
