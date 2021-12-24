@@ -27,6 +27,7 @@ List of pages (incl reference pages not in the journey)
   * [[Parameterization]]
   * [[Chisel Versions]]
   * [[Cake Pattern Figs ToC]]
+  * [[Adding an MMIO Peripheral]]
 * [[Sodor]]
 
 * [[Work in progress page]]
