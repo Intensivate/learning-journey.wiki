@@ -14,7 +14,6 @@ trait JustReadTopIO extends Bundle {
 
 The `ready` signal is provided to the `TopModule` (`val io: JustReadTopIO`). The `TopModule` extends (i.e. inheriting from) `HasRegMap` and it also gets the parameters (`def params: JustReadParams`). Then we instantiate the `ChiselModule`, i.e. the actual circuit. We can think of this as if the `TopModule` represents a wrapper around the `ChiselModule`.
 
-We put the result of the circuit into a register (`isJustRead` in the below code snippet) and then finally we map that register to the memory location (stored in `params.address`) using `regmap` construct. The register is mapped to a location defined in the `Params` class plus the offset (in this case `0x00`, so no offset) given within the `regmap`:
 ```
 trait JustReadTopModule extends HasRegMap
 {
@@ -34,6 +33,9 @@ trait JustReadTopModule extends HasRegMap
 	)
 }
 ```
+
+We put the result of the circuit into a register (`isJustRead` in the above code snippet) and then finally we expose that register to the CPU using `regmap` interface. To use `regmap`, we pass it a sequence of pairs. The first element in a pair is an offset from the base address (`params.address`), and in this case it's `0x00` - so no offset. The second element is a sequence of `RegField` objects, where each object maps a different register. `RegField`'s constructor accepts two arguments, register bit width (`params.width`) and the register itself (`isJustRead`). Here we expose only one register of parameterized bit width.
+
 
 To keep track of what is going on, in this updated graphical representation of our project the wrapper (`TopModule` related) items are shown in red in **Fig. MMIO.3**.
 
