@@ -7,7 +7,9 @@ Verilog and Chisel have some fundamental differences in how to think about time 
 
 For now, the most important thing to know is that Scala code and Chisel code are mixed together.  Many of the lines of code don't cause logic gates to get generated.  For example "val x = A ^ B" the "val x =" is pure scala, and the "A ^ B" is Chisel.  However, this line of code does not generate any circuit.  It is only a helper.  After this line, "x" is a shorthand for "A ^ B".  Circuit logic is only generated when the ":=" is used.  So, only lines that have a ":=" in them generate Verilog code.  (However, there are exceptions to this, notably Diplomacy and TileLink, which are covered in the advanced section).
 
-This is one main difference between Chisel and Verilog.  In Verilog nearly every line of code generates logic.  In Chisel, only a few lines of code actually generate logic.
+This is one main difference between Chisel and Verilog.  In Verilog nearly every line of code generates logic.  In Chisel, only a few of the lines of code actually generate logic, and ":=" is the trigger.
+
+For those who know object oriented programming, one thing that may be disorienting is that Chisel code rarely has member functions in the Classes.  That is because the Constructors of the classes are where the circuit logic is generated.  During the phase where the constructors are running it would be awkward to try to call member functions.  As a result, nearly all of the code that defines the logic of a chip is constructor code.  Things outside a constructor are generally only helpers and infrastructure that is pure scala code.
 
 ### Generating Verilog and waveforms
 
