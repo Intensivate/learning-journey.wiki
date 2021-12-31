@@ -5,6 +5,8 @@
 ### Difference between Chisel and Verilog
 Verilog and Chisel have some fundamental differences in how to think about time while writing code.  See [[Comparison to Verilog]] for more about this. 
 
+For now, the most important thing to know is that Scala code and Chisel code are mixed together.  Many of the lines of code don't cause logic gates to get generated.  For example "val x = A ^ B" the "val x =" is pure scala, and the "A ^ B" is Chisel.  However, this line of code does not generate any circuit.  It is only a helper.  After this line, "x" is a shorthand for "A ^ B".  Circuit logic is only generated when the ":=" is used.  So, only lines that have a ":=" in them generate Verilog code.  (However, there are exceptions to this, notably Diplomacy and TileLink, which are covered in the advanced section).
+
 ### Generating Verilog and waveforms
 
 In general, Verilog is generated from Chisel code within the Learning Journey as follows:
@@ -20,7 +22,7 @@ or b) from `bash`:
 ./run-examples.sh GCD --backend-name=verilator
 ```
 
-Either way, a number of files is generated in the `test_run_dir/examples/GCD/` directory. Among them the most interesting for us at this point are:
+Either way, a number of files are generated in the `test_run_dir/examples/GCD/` directory. Among them the most interesting for us at this point are:
 
   * GCD.v - Verilog code generated, and
   * GCD.vcd - vcd waveform dump of the signals during the simulation.
