@@ -5,7 +5,7 @@ To obtain `p-chipyard` do the following:
 git clone https://bitbucket.org/intensivate/p-chipyard.git
 cd p-chipyard
 ./scripts/init-submodules-no-riscv-tools.sh
-./scripts/build-toolchain.sh
+./scripts/build-toolchains.sh
 ```
 
 You can speed up the process if you increase the number of CPUs make may use. That, of course, works only if you actually do have the cores… Anyway, this is how:
