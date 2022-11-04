@@ -1,6 +1,19 @@
 # Install `p-chipyard`
 
-To obtain `p-chipyard` do the following:
+At this point, actually, there are two options. One is to simply install `p-chipyard` and see the example working. However, we recommend you don't do that (yes, I am aware the page title is exactly that, bare with me). We recommend that you actually install official `chipyard`, i.e. clean, without the working example we have created and built for this tutorial. That way, you get to build the example as you go through this tutorial, typing all the code for yourself.
+
+Either way, before you move on to that, you will need to install dependencies, as explained [in this page](https://chipyard.readthedocs.io/en/dev/Chipyard-Basics/Initial-Repo-Setup.html) - they provide instructions for both Ubuntu and CentOS.
+
+To obtain `chipyard` do the following:
+```
+git clone https://github.com/ucb-bar/chipyard.git
+cd chipyard
+./scripts/init-submodules-no-riscv-tools.sh
+./scripts/build-toolchains.sh
+```
+
+If you really, really don't want to type (again, that's the best way to learn, so you should really, really reconsider), you can install `p-chipyard` that contains the working example in the following manner:
+
 ```
 git clone https://bitbucket.org/intensivate/p-chipyard.git
 cd p-chipyard
