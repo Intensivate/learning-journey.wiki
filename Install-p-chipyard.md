@@ -8,9 +8,11 @@ To obtain `chipyard` do the following:
 ```
 git clone https://github.com/ucb-bar/chipyard.git
 cd chipyard
+git checkout 19152d3
 ./scripts/init-submodules-no-riscv-tools.sh
 ./scripts/build-toolchains.sh
 ```
+The reason to pull this particular commit is that this is when `p-chipyard` branched off, and that's the Chipyard codebase version this tutorial is compatible with.
 
 If you really, really don't want to type (again, that's the best way to learn, so you should really, really reconsider), you can install `p-chipyard` that contains the working example in the following manner:
 
