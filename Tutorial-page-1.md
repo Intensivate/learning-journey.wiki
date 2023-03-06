@@ -1,5 +1,7 @@
 [<<< Previous Page](Chisel-Introductory-Examples) (Chisel Introductory Examples)  [Next Page >> ](Tutorial-page-2) (Tutorial page 2)
 
+**March 2023 NOTE**: You are not supposed to execute any of the code below - remember, this is the theory intro <== so no cloning, scripting, running, executing - just **read**.
+
 ### 2.1. The Basics 
 
 ### 2.1.1 The Chisel Directory Structure
