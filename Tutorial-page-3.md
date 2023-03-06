@@ -1,5 +1,7 @@
 [<<< Previous Page](Tutorial-page-2) (Tutorial page 2)  [Next Page >> ](Tutorial-temp-end) (Tutorial temp end)
 
+**March 2023 NOTE**: You are not supposed to execute any of the code below - remember, this is the theory intro <== so no cloning, scripting, running, executing - just **read**.
+
 ## 3. Basic Types and Operations
 
 ### 3.1 Chisel Assignments and Reassignments
