@@ -1,5 +1,6 @@
 [<<< Previous Page](Big-Picture) (The Chisel Big Picture)  [Next Page >> ](Chisel-Introductory-Examples) (Chisel Introductory Examples)
 
+**March 2023 NOTE**: You are not supposed to execute any of the code below - remember, this is the theory intro <== so no cloning, scripting, running, executing - just **read**.
 
 **CHISEL2 NOTE**: This and all other parts of the Learning Journey are concerned with Chisel 3 - the current version of the language. However, if you are for some reason **interested in the deprecated Chisel 2 version**, we've set up a page collecting the appropriate documentation [here](Chisel2).
 ***
