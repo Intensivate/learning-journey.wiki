@@ -11,4 +11,4 @@ The Learning Journey consists of three stages:
 
 The first stage is contained on these Wiki pages. The second stage is outsourced, so after you finish the theory intro, you will be linked to a Chisel Bootcamp page (no download/installation required, you will be running the bootcamp in the cloud). Once you learn the syntax overthere, you are to come back here and we continue on the journey to learn how to use existing work and advance it with our own RTL development.
 
-Here is the step by step [[Learning journey]]
+Here is the step by step [[Learning journey]] <== this is the theory intro, just follow the links at the bottom, Prev/Next page.
