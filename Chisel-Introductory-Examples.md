@@ -1,5 +1,7 @@
 [<<< Previous Page](Setting-up-Chisel) (Setting up Chisel)  [Next Page >> ](Tutorial-Page-1) (Tutorial page 1)
 
+**March 2023 NOTE**: You are not supposed to execute any of the code below - remember, this is the theory intro <== so no cloning, scripting, running, executing - just **read**.
+
 In this section first an important practice of maintaining the directory structure is described and, then, the introductory examples of digital circuits implementation using Chisel are presented.
 
 ### Directory Structure
