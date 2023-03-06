@@ -2,7 +2,7 @@
 
 Congratulations, you just finished the first stage of the Chisel Learning Journey provided by Intensivate.
 
-Those of you who are on the Learning Journey for the first time, those who just read the theory intro and are supposed to learn the syntax now, you will be redirected to an address outside of this Wiki page.
+Those of you who are on the Learning Journey for the first time, those who just read the theory intro and are supposed to learn the syntax now, you will be redirected to an address outside of this Wiki.
 
 Before you do go to that second stage (explained in the next paragraph), please note somewhere that (maybe just bookmark this page), once you complete the work there, you are supposed to come back to [this Wiki page](https://github.com/Intensivate/learning-journey/wiki/Adding-an-MMIO-Peripheral) for the third stage.
 
