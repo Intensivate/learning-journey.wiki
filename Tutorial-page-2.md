@@ -1,5 +1,7 @@
 [<<< Previous Page](Tutorial-page-1) (Tutorial page 1)  [Next Page >> ](Tutorial-page-3) (Tutorial page 3)
 
+**March 2023 NOTE**: You are not supposed to execute any of the code below - remember, this is the theory intro <== so no cloning, scripting, running, executing - just **read**.
+
 ## 2.2 Combinational Logic
 
 ### Difference between Chisel and Verilog
