@@ -4,5 +4,7 @@ Our target is people who have strong experience with Verilog or VHDL, but now wa
 
 Then, once they’ve gone through that, then the way opens up, as they progress to more advanced stuff.  Once they get to advanced, then Rocket comes into the picture, and various functional units, and advanced code concepts, and all that.
 
+However, to actually achieve higher level of understanding regarding details of inner workings of `rocket-chip` we need to learn Scala, first. Therefore, if you are directed to the Learning Journey with the goal of gaining ability to work with parameters, diplomacy, guichip, and firesim, we ask you to dedicate some extra time to learn Scala. Do it by paying attention to the [Prerequisites](Prerequisites) page, Scala language section. There is a comprehensive MOOC at Coursera link there. It is the most systematic intro to Scala we have found up to now - but it is not critical for what we do here. Still, if there is time on your hands, we recommend you do it. For the purpose of picking up what we do make sure to be extra careful while doing the scala pages on the bootcamp (first page in the second part of the journey).
+
 ### Next Step
 The Chisel [[Big Picture]].
