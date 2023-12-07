@@ -74,3 +74,35 @@ class Passthrough extends Module {
   new_seq.foreach{ case(c, i) => i := c }
 }
 ```
+
+Note how we have all the steps explained in the Rocket-chip example above: concatennation, zipping and connecting up (using `foreach`, `=>` and `:=`). 
+
+Ok, let's see what happens behind the curtains. After the elaboration phase, this is the generated Verilog:
+
+```
+module Passthrough(
+  input        clock,
+  input        reset,
+  input  [3:0] io_in_1,
+  input  [3:0] io_in_2,
+  input  [3:0] io_in_3,
+  input  [3:0] io_in_4,
+  input  [3:0] io_in_5,
+  input  [3:0] io_in_6,
+  output [3:0] io_out_1,
+  output [3:0] io_out_2,
+  output [3:0] io_out_3,
+  output [3:0] io_out_4,
+  output [3:0] io_out_5,
+  output [3:0] io_out_6
+);
+  assign io_out_1 = io_in_1; // @[cmd25.sc 23:37]
+  assign io_out_2 = io_in_2; // @[cmd25.sc 23:37]
+  assign io_out_3 = io_in_3; // @[cmd25.sc 23:37]
+  assign io_out_4 = io_in_4; // @[cmd25.sc 23:37]
+  assign io_out_5 = io_in_5; // @[cmd25.sc 23:37]
+  assign io_out_6 = io_in_6; // @[cmd25.sc 23:37]
+endmodule
+```
+
+Note how in the end inputs are passed on (assigned) to appropriate outputs of the module.
