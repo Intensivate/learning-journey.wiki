@@ -1,5 +1,7 @@
 # Zip function
 
+## Introduction
+
 Zip method is used with collections. When we have two collections of the same or different data types we can create a new collection consisting of pairs/tuples of elements from both collections. Something like this:
 
 ```
@@ -11,11 +13,64 @@ CollectionZ = CollectionN.zip(CollectionA)
 
 In pure Scala these collection can be of different data types like above. However, the main application of the `zip` function in Chisel is for the purpose of connecting up bundles of signals. Since it is not possible to connect two signals of different Chisel data types, we don't use `zip` on collections of different types in Chisel.
 
-Let's take a look at a practical example from [Rocket-chip](https://github.com/chipsalliance/rocket-chip) project
-(async_ips ++ periph_ips ++ seip ++ core_ips)
+## Example from Rocket-chip
 
-Above line is the concatenation of 4 collections into one (not pairs or something), one single new collections having all elements of 4 collections.
-(async_ips ++ periph_ips ++ seip ++ core_ips).zip(interrupts)
-Then zip function is called upon that new collection with an argument (interrupts), and that is also a collection. Zip function concatenates these two collections to create a new collection consisting of pairs of elements of two collections.
+Let's take a look at a practical example from [Rocket-chip](https://github.com/chipsalliance/rocket-chip) project. [Here's an interesting line of code](https://github.com/chipsalliance/rocket-chip/blob/74d65ca320cf5f296b39dc5218f6f099e08e2794/src/main/scala/tile/Interrupts.scala#L82):
+
+```
 (async_ips ++ periph_ips ++ seip ++ core_ips).zip(interrupts).foreach { case(c, i) => c := i }
-And foreach is used to connect two elements of all pairs with each other as chisel connections. (edited) 
+```
+
+Let's understand each piece separately. This part:
+
+```
+async_ips ++ periph_ips ++ seip ++ core_ips
+```
+
+is concatenating collections into one single new collections having all elements of 4 collections in series.
+
+Next:
+
+```
+(async_ips ++ periph_ips ++ seip ++ core_ips).zip(interrupts)
+```
+
+the `zip` function is called upon that new collection with an argument (`interrupts`) which is also a collection. The `zip` function pairs up members of these two collections to create a new collection consisting of pairs of elements of two collections, like demonstrated in the introduction above.
+
+Finally:
+
+```
+(async_ips ++ periph_ips ++ seip ++ core_ips).zip(interrupts).foreach { case(c, i) => c := i }
+```
+
+here, `foreach` is used to connect two elements of a pairs, for every element (i.e. for every pair within the new, "zipped" collection) with each other as Chisel connections.
+
+## Demonstration in Verilog
+
+Since Rocket-chip is quite a large project, let's look at a generated Verilog of an equivalent example, just much simpler. First of all, here's the Chisel RTL of trivial `Passthrough` module:
+
+```
+class Passthrough extends Module {
+  val io = IO(new Bundle {
+    val in_1 = Input(UInt(4.W))
+    val in_2 = Input(UInt(4.W))
+    val in_3 = Input(UInt(4.W))
+    val in_4 = Input(UInt(4.W))
+    val in_5 = Input(UInt(4.W))
+    val in_6 = Input(UInt(4.W))
+    val out_1 = Output(UInt(4.W))
+    val out_2 = Output(UInt(4.W))
+    val out_3 = Output(UInt(4.W))
+    val out_4 = Output(UInt(4.W))
+    val out_5 = Output(UInt(4.W))
+    val out_6 = Output(UInt(4.W))
+  })
+    
+  val my_seq_1 = Seq(io.in_1, io.in_2, io.in_3)
+  val my_seq_2 = Seq(io.in_4, io.in_5, io.in_6)
+  val my_seq_3 = Seq(io.out_1, io.out_2, io.out_3, io.out_4, io.out_5, io.out_6)
+  val new_seq = (my_seq_1 ++ my_seq_2).zip(my_seq_3)
+  println(new_seq)
+  new_seq.foreach{ case(c, i) => i := c }
+}
+```
