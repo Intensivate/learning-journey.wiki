@@ -45,6 +45,18 @@ Finally:
 
 here, `foreach` is used to connect two elements of a pairs, for every element (i.e. for every pair within the new, "zipped" collection) with each other as Chisel connections.
 
+Looking at the part
+
+```
+case(c, i) => c := i
+```
+
+more carefully, here's the meaning of each piece:
+1. `=>` operator is a pure Scala operator used to [define functions](https://docs.scala-lang.org/tour/basics.html#functions), i.e. everything on the left hand side is a list of parameters and on the right hand side is an expression involving the parameters telling, what the function will do with the parameters coming in from the left. In Scala, functions don't have to have names, they may be anonymous. 
+1. `case` is a keyword used for matching patterns in Scala; in this particular case (no pun intended), it is used to match the pattern of `(c, i)`, i.e. make sure that the parameter on the left hand side is a tuple
+1. `:=` is a Chisel operator for making hardware connections, so what this function does on the right hand side is that it establishes a hardware collection (`assign` in Verilog) between the nodes coming in as parameters in a tuple.
+1. thanks to `foreach` above, this interconnection is executed for every pair of members of the newly created sequence.
+
 ## Demonstration in Verilog
 
 Since Rocket-chip is quite a large project, let's look at a generated Verilog of an equivalent example, just much simpler. First of all, here's the Chisel RTL of trivial `Passthrough` module:
