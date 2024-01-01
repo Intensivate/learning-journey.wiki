@@ -29,6 +29,7 @@ List of pages (incl reference pages not in the journey)
   * [[Cake Pattern Figs ToC]]
   * [[Adding an MMIO Peripheral]]
   * [[Zip function]]
+  * [[Map Function]]
 * [[Sodor]]
 
 * [[Work in progress page]]
